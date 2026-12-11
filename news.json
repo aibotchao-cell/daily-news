@@ -1,89 +1,161 @@
 {
- "generated": "2026-12-11T07:00:17.268646+08:00",
- "now": "2026-12-11 07:00",
+ "generated": "2026-12-12T07:00:02.675555+08:00",
+ "now": "2026-12-12 07:00",
  "football": [
   {
-   "dt": "2026-12-10T22:33:50+00:00",
-   "title": "Europa League roundup: Bournemouth lose 100% record as Juventus go top",
-   "link": "https://www.theguardian.com/football/2026/dec/10/europa-league-roundup-celtic-omonia-jagiellonia-crystal-palace-bournemouth-viktoria-brighton-monaco",
-   "desc": "Viktoria Plzen stun Cherries; Juve rout Hapoel Be’er Sheva Celtic come back to beat Omonia; Palace draw in Poland Eli Junior Kroupi scored his first goal of the season but Bournemouth suffered their first Europa League defeat as they lost 3-2 to Viktoria Plzen . Bournemouth were aiming to become the first team to win their first six games in a European competition and looked on course after Kroupi and Amine Adli had twice given them the lead. But they slipped to a third match without a win – having previously been on an 11-match winning streak – after goals from Christophe Kabongo, Filip Prebsl and Tobias Paliscak. Continue reading...",
+   "dt": "2026-12-11T22:42:40+00:00",
+   "title": "Women’s World Cup draw: group-by-group analysis for the 2027 tournament",
+   "link": "https://www.theguardian.com/football/2026/dec/11/womens-world-cup-2027-draw-group-by-group-analysis",
+   "desc": "How each team qualified, who will be favourites to progress to the knockout stage and which games to look out for Brazil begin their World Cup campaign at the Maracanã against 2023 co-hosts New Zealand and the draw has been kind to the host nation. North Korea present a bit of an unknown challenge. They did not enter the 2023 edition of the tournament, failed to qualify for the 2019 World Cup and were denied entry to qualifying for the 2015 World Cup after several players failed doping tests. However, after a 2-1 loss to Australia in the quarter-finals of the Asian Cup they beat Chinese Taipei in a play-in match to earn their place in Brazil. Austria or El Salvador will contest an intercontinental playoff to complete Group A. Brazil’s prospect of progression is strong and will hopefully convince Marta to head to her seventh World Cup at 41. Can Brazil go all the way? They have a talented squad and if they can feed off the likely big and vocal home support then anything is possible. Continue reading...",
    "src": "Guardian Football",
-   "lead": "Cherries lose 100% record; Juve rout Hapoel Be’er Sheva Celtic come back to beat Omonia; Palace draw in Poland Eli Junior Kroupi scored his first goal of the season but Bournemouth suffered their first Europa League defeat as they lost 3-2 to Viktoria Plzen ."
+   "lead": "How each team qualified, who will be favourites to progress to the knockout stage and which games to look out for Brazil begin their World Cup campaign at the Maracanã against 2023 co-hosts New Zealand and the draw has been kind to the host nation. North Korea present a bit of an unknown challenge."
   },
   {
-   "dt": "2026-12-10T22:25:55+00:00",
-   "title": "Chelsea in race for Nusa - Friday's gossip",
-   "link": "https://www.bbc.co.uk/sport/football/articles/cmlyjx20e09wo?at_medium=RSS&at_campaign=rss",
-   "desc": "Chelsea are keen on Antonio Nusa but RB Leipzig do not plan to sell the winger, Richarlison would welcome switching Tottenham for Manchester United, Liverpool open talks for Monaco midfielder Lamine Camara, plus more.",
+   "dt": "2026-12-11T22:11:22+00:00",
+   "title": "Man City & Liverpool eye Kayode - Saturday's gossip",
+   "link": "https://www.bbc.co.uk/sport/football/articles/cwly4e4zn48yo?at_medium=RSS&at_campaign=rss",
+   "desc": "Brentford defender Michael Kayode a target for Liverpool and Manchester City, Barcelona are getting cold feet over a move for City striker Erling Haaland, Newcastle ready to offload forward Yoane Wissa, plus more.",
    "src": "BBC Sport Football",
-   "lead": "Chelsea keen on Antonio Nusa but RB Leipzig do not plan to sell the winger, Richarlison would welcome switching Tottenham for Manchester United , and Liverpool target Monaco midfielder Lamine Camara. Chelsea are very much in the race to sign RB Leipzig and Norway winger Antonio Nusa, 21, who is valued at around £85m. (Mail - subscription required) , external"
+   "lead": "Brentford defender Michael Kayode is a target for Liverpool and Manchester City , Barcelona are getting cold feet over a move for City striker Erling Haaland, Newcastle ready to offload forward Yoane Wissa. Manchester City and Liverpool are stepping up their interest in Brentford 's Italy right-back Michael Kayode, 22."
   },
   {
-   "dt": "2026-12-10T22:13:24+00:00",
-   "title": "Monaco’s Diop hits double to hurt Brighton’s chances of top-eight place",
-   "link": "https://www.theguardian.com/football/2026/dec/10/brighton-monaco-conference-league-match-report",
-   "desc": "“Our time is now,” was the message that greeted the Brighton supporters on giant screens as they arrived for this top-of-the table encounter. The pre-match video featured a fired-up Fatboy Slim speaking over a stirring montage that climaxed with the artist also known as Norman Cook delivering the line: “We’ve waited long enough.” But having been cruising towards a victory that would have virtually assured their place in the knockout stages of the Conference League with a game to spare courtesy of goals from Ibrahim Osman and Yasin Ayari, Fabian Hürzeler watched on in horror as the substitute Edan Diop scored twice for Monaco in three minutes to spoil the party. It was a brutal reminder that while they may be flying high in the Premier League, bringing home a first major trophy in the year Brighton celebrated their 125th anniversary is by no means guaranteed. Continue reading...",
+   "dt": "2026-12-11T22:03:32+00:00",
+   "title": "Former France and Spurs keeper Lloris retires at 39",
+   "link": "https://www.bbc.co.uk/sport/football/articles/cq9vw4n2g01po?at_medium=RSS&at_campaign=rss",
+   "desc": "Former France and Tottenham goalkeeper Hugo Lloris announces his retirement from playing aged 39.",
+   "src": "BBC Sport Football",
+   "lead": "Former France and Tottenham goalkeeper Hugo Lloris has retired from playing at the age of 39. Lloris, whose 145 caps is a record for France, was captain when his country won the 2018 World Cup. He had spells at Nice and Lyon prior to an August 2012 move to Tottenham, for whom he made a club record 361 Premier League appearances."
+  },
+  {
+   "dt": "2026-12-11T22:00:00+00:00",
+   "title": "Iling-Junior fires Bolton past Wrexham - and to fourth straight win",
+   "link": "https://www.skysports.com/football/bolton-wanderers-vs-wrexham/report/560739",
+   "desc": "Bolton secured a fourth straight Championship win for the first time since March 2013 as they beat Wrexham 1-0 on Friday night.",
+   "src": "Sky Sports Football",
+   "lead": "Bolton Wanderers vs Wrexham. EFL Championship. Toughsheet Community Stadium Attendance: Attendance 22,315. Report and free match highlights from the Sky Bet Championship match between Bolton Wanderers and Wrexham at the Toughsheet Community Stadium on Friday; a goal from Aston Villa loanee Samuel Iling-Junior secures a fourth straight league win for Steven S…"
+  },
+  {
+   "dt": "2026-12-11T21:50:00+00:00",
+   "title": "WSL latest: Spurs beat Charlton to remain five clear of Arsenal",
+   "link": "https://www.skysports.com/football/live-blog/11095/13208899/wsl-news-transfers-rumours-gossip-and-womens-football-latest",
+   "desc": "",
+   "src": "Sky Sports Football",
+   "lead": ""
+  },
+  {
+   "dt": "2026-12-11T21:42:21+00:00",
+   "title": "WSL roundup: Arsenal sweep into post-Slegers era with dominant win at Everton",
+   "link": "https://www.theguardian.com/football/2026/dec/11/womens-super-league-arsenal-melissa-clarke-reed-everton-tottenham-charlton",
+   "desc": "Alessia Russo’s double fires Gunners to a 4-1 victory Spurs up to joint-third after 1-0 win against Charlton Melissa Clarke-Reed’s time as interim head coach got off to a solid start as she guided Arsenal to a mature 4-1 victory against Everton . Tottenham, meanwhile, saw off Charlton to move up to fourth in the Women’s Super League table. There has been plenty of change at Arsenal since the last time they took to the field. A drab goalless draw at home to West Ham before the international break forced the club hierarchy to take action as they made the decision to part ways with Renée Slegers and assistant Aaron D’Antino. Having taken just 15 points in 11 league matches, this Friday night encounter felt like a must-win for the Gunners with the pressure immediately on Clarke-Reed to bring home a fourth league victory of the season. Continue reading...",
    "src": "Guardian Football",
-   "lead": "“Our time is now,” was the message that greeted the Brighton supporters on giant screens as they arrived for this top-of-the table encounter. The pre-match video featured a fired-up Fatboy Slim speaking over a stirring montage that climaxed with the artist also known as Norman Cook delivering the line: “We’ve waited long enough.” But having been cruising tow…"
+   "lead": "Alessia Russo’s double fires Gunners to a 4-1 victory Spurs up to joint-third after 1-0 win against Charlton Melissa Clarke-Reed’s time as interim head coach got off to a solid start as she guided Arsenal to a mature 4-1 victory against Everton . Tottenham, meanwhile, saw off Charlton to move up to fourth in the Women’s Super League table."
   },
   {
-   "dt": "2026-12-10T22:11:50+00:00",
-   "title": "Will Celtic take Europa League chance after another late winner?",
-   "link": "https://www.bbc.co.uk/sport/football/articles/c5vg2lk8km4eo?at_medium=RSS&at_campaign=rss",
-   "desc": "After another dramatic Europa League away win, Celtic give themselves a chance to progress - but will they take it?",
+   "dt": "2026-12-11T21:30:04+00:00",
+   "title": "Burnham releases list of 54 events showing dealings with Manchester City",
+   "link": "https://www.bbc.co.uk/news/articles/ckreglqz01e2o?at_medium=RSS&at_campaign=rss",
+   "desc": "Burnham has insisted details of his dealings with the club will show he \"acted in the right way\".",
    "src": "BBC Sport Football",
-   "lead": "Another dramatic Europa League away win, another crucial goal from a big-money summer signing for Celtic. While some fans may prefer more routine wins, Camillo Duran's last-ditch clincher against Torreense and Kasper Hogh's at Omonia Nicosia have given them two moments to celebrate as the Scottish champions continue their quest for continental progression."
+   "lead": "Andy Burnham has published the details of 54 events and meetings involving figures from Manchester City football club, when he was mayor of Greater Manchester. The prime minister had promised to publish details of all his dealings with the club, whose Abu Dhabi owners were major property investors in the city during his time as mayor, following pressure from…"
   },
   {
-   "dt": "2026-12-10T22:00:00+00:00",
-   "title": "Plzen stun Bournemouth in thriller",
-   "link": "https://www.skysports.com/football/bournemouth-vs-fc-viktoria-plzen/report/577836",
-   "desc": "Bournemouth surrendered the lead twice as Europa League visitors Viktoria Plzen came from behind to win 3-2.",
+   "dt": "2026-12-11T21:20:47+00:00",
+   "title": "Fox loses World Cup rights amid Netflix deal reports",
+   "link": "https://www.bbc.co.uk/sport/football/articles/cw30g4lge94lo?at_medium=RSS&at_campaign=rss",
+   "desc": "US broadcaster Fox loses the rights to show the next two men's World Cups amid reports Fifa agrees a deal with streaming service Netflix.",
+   "src": "BBC Sport Football",
+   "lead": "US broadcaster Fox has lost the rights to show the 2030 and 2034 men's World Cups in the United States and Canada amid reports Fifa has agreed a deal with streaming service Netflix. Fox attracted record audiences for the 2026 tournament, held in USA, Canada and Mexico, with around 40m viewers in the United States watching the final."
+  },
+  {
+   "dt": "2026-12-11T21:00:00+00:00",
+   "title": "Arsenal rediscover clinical edge in post-Slegers Everton thrashing",
+   "link": "https://www.skysports.com/football/news/11095/13622624/everton-1-4-arsenal-the-gunners-dominate-in-first-wsl-game-since-renee-slegers-sacking",
+   "desc": "Arsenal fired four past Everton in their first WSL game since head coach Renee Slegers was sacked.",
    "src": "Sky Sports Football",
-   "lead": "Bournemouth vs FC Viktoria Plzen. UEFA Europa League Round 1. Junior Kroupi and Amine Adli twice put Bournemouth ahead against Viktoria Plzen in the Europa League; Tobias Paliscak curled in second-half winner for Czech visitors Bournemouth surrendered the lead twice as Europa League visitors Viktoria Plzen came from behind to win 3-2."
+   "lead": "Match report as Arsenal beat Everton 4-1 in the WSL; the Gunners were playing in their first game since Renee Slegers was sacked; Alessia Russo scored twice as Arsenal scored as many at Goodison Park as previous five games Please use Chrome browser for a more accessible video player Arsenal fired four past Everton in their first WSL game since head coach Ren…"
   },
   {
-   "dt": "2026-12-10T22:00:00+00:00",
-   "title": "Brighton slip to Monaco draw after 85 seconds of madness",
-   "link": "https://www.skysports.com/football/brighton-and-hove-albion-vs-monaco/report/577959",
-   "desc": "Brighton let a two-goal lead slip as substitute Edan Diop inspired Monaco to an incredible 2-2 draw at the Amex.",
-   "src": "Sky Sports Football",
-   "lead": "Brighton and Hove Albion vs Monaco. UEFA Conference League Round 1. Match report as Brighton draw 2-2 with Monaco in the UEFA Conference League; Fabian Hurzeler's side led 2-0 before conceding twice in 85 seconds to lose control of the tie; Brighton drop to fifth in the league phase standings Brighton let a two-goal lead slip as substitute Edan Diop inspired…"
-  },
-  {
-   "dt": "2026-12-10T21:59:34+00:00",
-   "title": "Sunderland’s special San Siro night turns sour in first half against Milan",
-   "link": "https://www.theguardian.com/football/2026/dec/10/milan-sunderland-europa-league-match-report",
-   "desc": "The evening mist enveloping Milan was really quite light but Sunderland could have been forgiven for believing they were trapped in the worst sort of impenetrable freezing fog. Régis Le Bris’s players had been looking forward to this fixture ever since the draw was made in late August but departed San Siro with reason to ponder the old adage about being careful what you wish for. Continue reading...",
+   "dt": "2026-12-11T20:58:21+00:00",
+   "title": "Andy Burnham had 54 meetings with Manchester City officials, records show",
+   "link": "https://www.theguardian.com/politics/2026/dec/11/andy-burnham-meetings-manchester-city-officials-records-show",
+   "desc": "Details of events prime minister attended while Greater Manchester mayor disclosed amid scandal over club’s finances Andy Burnham had 54 meetings and engagements linked to Manchester City during his nine years as mayor of the region, newly released documents reveal. Two of the engagements published were with Khaldoon al-Mubarak, the chair of the football club, including a “significant” one-to-one at an investment summit in 2021. Continue reading...",
    "src": "Guardian Football",
-   "lead": "The evening mist enveloping Milan was really quite light but Sunderland could have been forgiven for believing they were trapped in the worst sort of impenetrable freezing fog. Régis Le Bris’s players had been looking forward to this fixture ever since the draw was made in late August but departed San Siro with reason to ponder the old adage about being care…"
-  },
-  {
-   "dt": "2026-12-10T21:00:00+00:00",
-   "title": "Sunderland's Milan adventure ends in bruising defeat",
-   "link": "https://www.skysports.com/football/ac-milan-vs-sunderland/report/577844",
-   "desc": "Sunderland's European adventure is starting to take its toll as a leggy-looking Black Cats side were swept aside 3-0 by AC Milan in the Europa League.",
-   "src": "Sky Sports Football",
-   "lead": "AC Milan vs Sunderland. UEFA Europa League Round 1. Match report as after the euphoria of a Tyne-Wear derby victory, Sunderland endure a sobering night at the San Siro with Goncalo Ramos, Ardon Jashari and Francesco Camarda on target; Noah Sadiki limped off inside 10 minutes to add to Sunderland's injury woes Sunderland's European adventure is starting to ta…"
-  },
-  {
-   "dt": "2026-12-10T19:57:00+00:00",
-   "title": "Palace held in Poland after throwing away another lead",
-   "link": "https://www.skysports.com/football/jagiellonia-bialystok-vs-crystal-palace/report/577839",
-   "desc": "Crystal Palace's inability to hold a lead proved costly yet again as Thomas Frank's side slumped to a 2-2 draw to Poland's Jagiellonia Bialystok in the Europa League.",
-   "src": "Sky Sports Football",
-   "lead": "Jagiellonia Bialystok vs Crystal Palace. UEFA Europa League Round 1. Match report as Crystal Palace draw 2-2 with Jagiellonia Bialystok in the Europa League; Thomas Frank's side threw away a lead for the third straight game after Jorgen Strand Larsen put them ahead; Eddie Nketiah's header salvaged a point after Eagles fell behind in Poland Crystal Palace's i…"
-  },
-  {
-   "dt": "2026-12-10T18:01:54+00:00",
-   "title": "Williams and O'Leary depart as Swansea name staff",
-   "link": "https://www.bbc.co.uk/sport/football/articles/c64gny8nywdro?at_medium=RSS&at_campaign=rss",
-   "desc": "Freyr Alexandersson says Ashley Williams has opted to leave as part of a coaching reshuffle which sees three new faces arrive at Swansea City.",
-   "src": "BBC Sport Football",
-   "lead": "Freyr Alexandersson says Ashley Williams has opted to leave Swansea City as part of a coaching reshuffle at the Championship club. Former captain Williams returned to Swansea as interim head coach following the departure of Vitor Matos last month and had indicated he was interested in staying on under Alexandersson."
+   "lead": "Details of events prime minister attended while Greater Manchester mayor disclosed amid scandal over club’s finances Andy Burnham had 54 meetings and engagements linked to Manchester City during his nine years as mayor of the region, newly released documents reveal."
   }
  ],
  "finance": [
+  {
+   "dt": "2026-12-11T22:39:03+00:00",
+   "title": "Netflix Is Said to Strike $3.5 Billion World Cup Deal as It Expands Live Sports",
+   "link": "https://www.nytimes.com/2026/12/11/business/netflix-fifa-world-cup-media-rights.html",
+   "desc": "The streaming giant has secured the rights to broadcast the 2030 and 2034 World Cups in the United States, besting Fox Sports.",
+   "src": "NYT Business",
+   "lead": "The streaming giant has secured the rights to broadcast the 2030 and 2034 World Cups in the United States, besting Fox Sports."
+  },
+  {
+   "dt": "2026-12-12T06:36:28+08:00",
+   "title": "記憶體市場兩樣情 DRAM、NAND 不同調 AI 改寫產能供給成關鍵",
+   "link": "https://money.udn.com/money/story/5612/9935600",
+   "desc": "記憶體現貨價格走弱，市場對明年景氣看法分歧，DRAM在AI需求支撐下仍有望延續供不應求格局，NAND Flash則面臨短期價格修正壓力。不過，從全球記憶體大廠近期釋出的訊息來看，AI正改變兩大記憶體產品的產能消耗速度，即使原廠持續擴產，實際增加的記憶體供給也可能低於預期，成為左右明年行情的重要變數。",
+   "src": "經濟日報",
+   "lead": "記憶體現貨價格走弱，市場對明年景氣看法分歧，DRAM在AI需求支撐下仍有望延續供不應求格局，NAND Flash則面臨短期價格修正壓力。不過，從全球記憶體大廠近期釋出的訊息來看，AI正改變兩大記憶體產品的產能消耗速度，即使原廠持續擴產，實際增加的記憶體供給也可能低於預期，成為左右明年行情的重要變數。"
+  },
+  {
+   "dt": "2026-12-11T22:35:58+00:00",
+   "title": "Inside the Tumult at New York Public Radio",
+   "link": "https://www.nytimes.com/2026/12/11/business/media/new-york-public-radio-christy-tanner-lawsuit.html",
+   "desc": "Months of tension at an iconic New York institution led to the sudden dismissal of its sixth chief executive in eight years.",
+   "src": "NYT Business",
+   "lead": "Months of tension at an iconic New York institution led to the sudden dismissal of its sixth chief executive in eight years."
+  },
+  {
+   "dt": "2026-12-12T06:33:45+08:00",
+   "title": "美股收盤》晶片股反彈！費半勁揚4.24％、道瓊收黑 台積電ADR漲2.07％",
+   "link": "https://ec.ltn.com.tw/article/breakingnews/5670520",
+   "desc": "科技與半導體股反彈，美股週五（11日）收盤漲跌互見，那斯達克指數上漲1.09%，費城半導體指數勁揚4.24%，S&P 500指數小漲 0.28%，不過油價重挫壓抑石油股表現，道瓊...…",
+   "src": "自由時報 財經",
+   "lead": "〔即時新聞／綜合報導〕科技與半導體股反彈，美股週五（11日）收盤漲跌互見，那斯達克指數上漲1.09%，費城半導體指數勁揚4.24%，S&P 500指數小漲 0.28%，不過油價重挫壓抑石油股表現，道瓊工業指數收黑逾150點。台股ADR漲多跌少，台積電ADR上漲2.07%。 美股週五漲跌互見，博通大漲 8.72%、美光勁揚 6.62%，Meta 強漲 5.85%，成為支撐大盤的重要力量，輝達也反彈1.56%。不過AI基礎建設的融資疑慮仍未消散，新雲端業者持續承壓，顯示資金對AI類股的態度出現分歧。 雖然週五除道瓊外的三大指數均上漲，仍不足以扭轉全週頹勢。道瓊與標普500指數本週均下跌逾3%，連續第二週收黑；那斯達克指數週跌逾2%，終止連兩週上漲。 本週市場接連受到貨幣政策與AI投資疑慮衝擊。"
+  },
+  {
+   "dt": "2026-12-12T05:30:00+08:00",
+   "title": "財經青紅燈》刷卡拚5.5兆大關",
+   "link": "https://ec.ltn.com.tw/article/paper/1781938",
+   "desc": "■王孟倫 五大因素推升我國信用卡刷卡金額續創新高！根據最新統計，今年前10月累計刷卡簽帳金額已達4兆7198億元、年增14.12%，再度寫下同期新高；進一步分析，主要成長動能因素包括「非現金支付普及」、「繳稅季效應發酵」、「發卡行推聯名卡和促銷活動」、「國人海外旅遊頻創新高」與「銀行積極促銷刷…",
+   "src": "自由時報 財經",
+   "lead": "五大因素推升我國信用卡刷卡金額續創新高！根據最新統計，今年前10月累計刷卡簽帳金額已達4兆7198億元、年增14.12%，再度寫下同期新高；進一步分析，主要成長動能因素包括「非現金支付普及」、「繳稅季效應發酵」、「發卡行推聯名卡和促銷活動」、「國人海外旅遊頻創新高」與「銀行積極促銷刷卡消費」等。 若從單月來看，今年10月單月簽帳金額衝出4959億元、年增9.37%；累計今年前10月更達4兆7198億元，距離5兆元只相差2802億元，依目前成長速度來看，2026年全年有望突破5.5兆元大關。"
+  },
+  {
+   "dt": "2026-12-11T20:37:45+00:00",
+   "title": "Government stock-trading ban tops voters’ priorities as corruption concerns grip U.S.: CNBC survey",
+   "link": "https://www.cnbc.com/2026/12/11/government-stock-trading-ban-cnbc-survey.html",
+   "desc": "Forty-eight percent of registered voters believe the most crucial issue for the incoming Congress should be a ban on government officials owning stocks.",
+   "src": "CNBC Markets",
+   "lead": "In an unprecedented sign of the changed political mood in America, the voting public believes the most crucial issue for the incoming Congress should be a ban on government officials owning stocks in private companies, according to the latest CNBC All-America Economic Survey ."
+  },
+  {
+   "dt": "2026-12-12T02:21:31+08:00",
+   "title": "輝達海外 AI 設備只租不賣 台鏈「美國製造」戰略更重要了",
+   "link": "https://money.udn.com/money/story/5612/9935351",
+   "desc": "輝達（NVIDIA）傳出為防堵AI晶片被轉運到限制地區，將在最新出貨的Vera Rubin世代開始實施伺服器「只租不賣」且排除美國地區雲端服務業者。",
+   "src": "經濟日報",
+   "lead": "輝達（NVIDIA）傳出為防堵AI晶片被轉運到限制地區，將在最新出貨的Vera Rubin世代開始實施伺服器「只租不賣」且排除美國地區雲端服務業者。 業界指出，此舉對於鴻海 （2317） 、廣達、緯創等代工大廠來說可能相對較有優勢，因主要客戶集中美國。昨（11）日代工廠低調不表態，輝達主力伺服器供應鏈表示，初步觀察，具體影響目前尚未明朗。 業界分析可能的狀況，首先是未來輝達直接與代工供應鏈合作模式將轉變，輝達過去主要委外生產L6規格，但採取出租方式後，等於將大幅升級到從L6到L10的整機櫃都將與代工廠直接合作。 第二是代工廠在美國的生產據點將會格外重要，能方便輝達及美國官方直接即時管理及審核出口，代工大廠未來在美國仍會持續擴大產能。"
+  },
+  {
+   "dt": "2026-12-12T01:19:47+08:00",
+   "title": "英國經濟成長停滯 歐股承壓收黑",
+   "link": "https://www.cna.com.tw/news/afe/202612120002.aspx",
+   "desc": "（中央社倫敦11日綜合外電報導）受英國10月經濟成長意外停滯影響，歐洲股市今天收黑。",
+   "src": "中央社 財經",
+   "lead": "巴黎CAC 40指數下跌30.52點或0.37%，收在8230.29點。（編譯： 徐睿承 ）1151212"
+  },
+  {
+   "dt": "2026-12-11T23:13:38+08:00",
+   "title": "輝達股價跌破黃仁勳復職前價位 市場疑慮加深",
+   "link": "https://www.cna.com.tw/news/afe/202612110292.aspx",
+   "desc": "（中央社紐約11日綜合外電報導）在外界對輝達（Nvidia）執行長黃仁勳與一名疑似中國間諜有染的疑慮加深之際，輝達股價今天跌破黃仁勳復職前的價位，延續近期跌勢。",
+   "src": "中央社 財經",
+   "lead": "（中央社紐約11日綜合外電報導）在外界對輝達（Nvidia）執行長黃仁勳與一名疑似中國間諜有染的疑慮加深之際，輝達股價今天跌破黃仁勳復職前的價位，延續近期跌勢。 法新社報導，在格林威治時間14時45分左右，輝達股價下跌0.4%，報125.14美元，稍早曾一度跌破124美元。 在黃仁勳意外回任執行長前的那個週五（11月20日），輝達收在125.53美元。（編譯： 陳正健 ）1151211"
+  },
   {
    "dt": "2026-12-10T22:57:36+00:00",
    "title": "U.S. consumer prices dip in November, but annual rate still 3.7%",
@@ -91,78 +163,6 @@
    "desc": "The CPI was expected to show an annual inflation rate in November of 3.7% on a monthly decrease of 0.1%, according to the Dow Jones consensus forecast.",
    "src": "CNBC Markets",
    "lead": "Consumer prices nudged lower in November as receding energy costs helped offset what otherwise has been persistent inflation, the Bureau of Labor Statistics reported Thursday. The consumer price index , a broad-based measure of goods and services costs across the U.S. economy, declined 0.1% for the month, putting the annual rate at 3.7%."
-  },
-  {
-   "dt": "2026-12-10T22:39:27+00:00",
-   "title": "Nvidia’s Stock Erases Gains Since Jensen Huang’s Return",
-   "link": "https://www.nytimes.com/2026/12/10/business/nvidia-stock-jensen-huang.html",
-   "desc": "The company’s share price has faced pressure as Congress stepped up scrutiny of Mr. Huang and the company released a delayed financial filing detailing new and daunting risks.",
-   "src": "NYT Business",
-   "lead": "The company’s share price has faced pressure as Congress stepped up scrutiny of Mr. Huang and the company released a delayed financial filing detailing new and daunting risks."
-  },
-  {
-   "dt": "2026-12-10T22:11:46+00:00",
-   "title": "Stocks Sink on Inflation Fears and Sign of A.I. Slowdown",
-   "link": "https://www.nytimes.com/2026/12/10/business/us-stocks-drop-inflation.html",
-   "desc": "The S&P 500 fell nearly 3 percent on Thursday, its worst one-day drop in almost three weeks, as investors braced for more interest rate increases.",
-   "src": "NYT Business",
-   "lead": "The S&P 500 fell nearly 3 percent on Thursday, its worst one-day drop in almost three weeks, as investors braced for more interest rate increases."
-  },
-  {
-   "dt": "2026-12-11T06:07:43+08:00",
-   "title": "美股收盤》AI疑慮再起！道瓊暴跌1586點 台積電ADR跌近5％",
-   "link": "https://ec.ltn.com.tw/article/breakingnews/5669558",
-   "desc": "由於對AI發展和通膨的疑慮加深，週四華爾街股市暴跌，道瓊工業指數大跌1586.58點、3.13%，失守5萬點大關，創下自11月5日以來的最大單日跌幅。標普500指數下跌2.91%...…",
-   "src": "自由時報 財經",
-   "lead": "〔即時新聞／綜合報導〕由於對AI發展和通膨的疑慮加深，週四華爾街股市暴跌，道瓊工業指數大跌1586.58點、3.13%，失守5萬點大關，創下自11月5日以來的最大單日跌幅。標普500指數下跌2.91%，那斯達克指數則3.03%，費城半導體指數重挫4.69%，台積電ADR下跌16.11美元、4.73%，收在324.26美元。 綜合外媒報導，市場仍在消化美國聯準會（Fed）週三宣布升息1碼及預測2027年升息兩次的訊息。最新的通膨報告顯示，由於汽油價格回落，美國11月消費者價格下降，但也顯示通膨率居高不下，讓投資人對利率前景感到擔憂。"
-  },
-  {
-   "dt": "2026-12-10T21:40:12+00:00",
-   "title": "James Cameron Looks Beyond ‘Avatar’ in Deal With Skydance",
-   "link": "https://www.nytimes.com/2026/12/10/business/media/james-cameron-skydance-david-ellison.html",
-   "desc": "The filmmaker will direct two big-budget movies for David Ellison’s entertainment empire, raising questions about the future of Disney’s “Avatar” franchise.",
-   "src": "NYT Business",
-   "lead": "The filmmaker will direct two big-budget movies for David Ellison’s entertainment empire, raising questions about the future of Disney’s “Avatar” franchise."
-  },
-  {
-   "dt": "2026-12-11T05:28:20+08:00",
-   "title": "AI疑慮與升息預期夾擊 美股收盤盡墨道瓊跌逾1500點",
-   "link": "https://www.cna.com.tw/news/afe/202612110015.aspx",
-   "desc": "（中央社紐約10日綜合外電報導）華爾街主要指數今天大幅收低，主因市場再度擔憂融資問題，使得人工智慧（AI）類股賣壓加劇，同時最新通膨數據也未能有效緩解市場對美國進一步升息的憂慮。",
-   "src": "中央社 財經",
-   "lead": "（中央社紐約10日綜合外電報導）華爾街主要指數今天大幅收低，主因市場再度擔憂融資問題，使得人工智慧（AI）類股賣壓加劇，同時最新通膨數據也未能有效緩解市場對美國進一步升息的憂慮。 費城半導體指數下跌433.20點或4.69%，收8794.94點。（編譯： 楊昭彥 ）1151211"
-  },
-  {
-   "dt": "2026-12-11T05:09:15+08:00",
-   "title": "中東油輪遇襲抵銷供應過剩疑慮 布倫特油價小漲",
-   "link": "https://www.cna.com.tw/news/afe/202612110013.aspx",
-   "desc": "（中央社休士頓10日綜合外電報導）國際基準布倫特原油價格今天小幅收高，主因市場對中東油輪遇襲的疑慮，大致抵銷了供應增加帶來的擔憂。",
-   "src": "中央社 財經",
-   "lead": "（中央社休士頓10日綜合外電報導）國際基準布倫特原油價格今天小幅收高，主因市場對中東油輪遇襲的疑慮，大致抵銷了供應增加帶來的擔憂。 路透社報導，布倫特原油期貨昨天剛創下兩週多來的新低，今天每桶上漲48美分或0.5%，收在90.18美元。 美國西德州中級原油期貨繼昨天收低後，今天每桶再跌10美分或0.12%，收在81.91美元。（編譯： 楊昭彥 ）1151211"
-  },
-  {
-   "dt": "2026-12-11T03:54:59+08:00",
-   "title": "輝達點名有台廠涉及違規 10-Q 季報增列近7,000字風險因素",
-   "link": "https://money.udn.com/money/story/5612/9933242",
-   "desc": "輝達（NVIDIA）9日在最後期限前提交10-Q季報，整體財報數字未變，並提及來自台灣的營收占比穩定維持約四分之一，且高度集中於五大代工廠，但增列近7,000字的風險因素，同時表示「合理可能」因在台灣向一家客戶交付晶片，面臨「重大」罰款。",
-   "src": "經濟日報",
-   "lead": "輝達（NVIDIA）9日在最後期限前提交10-Q季報，整體財報數字未變，並提及來自台灣的營收占比穩定維持約四分之一，且高度集中於五大代工廠，但增列近7,000字的風險因素，同時表示「合理可能」因在台灣向一家客戶交付晶片，面臨「重大」罰款。 輝達在最新季報所列的上季營收、資料中心營收、毛利率等財務數字，及營運觀點，都與先前公布的財報相同，均表示新一代Rubin架構在第3季開始向客戶推出，創史上最快「架構爬坡」（ architecture ramp ）速度，暗示Rubin架構進入量產提升階段，且客戶導入速度極快，有助化解市場憂慮。 輝達詳列，上季來自台灣的營收達302.95億美元，占全球的26%，為僅次美國的第二大營收來源。"
-  },
-  {
-   "dt": "2026-12-10T19:51:51+00:00",
-   "title": "U.S. budget deficit jumped in November, now up 28% from a year ago on debt financing burden",
-   "link": "https://www.cnbc.com/2026/12/10/us-budget-deficit-jumped-in-november-now-up-28percent-from-a-year-ago-on-debt-financing-burden.html",
-   "desc": "The U.S. budget hole grew deeper in November, putting the deficit at more than half a trillion dollars just two months into the fiscal year.",
-   "src": "CNBC Markets",
-   "lead": "The U.S. budget hole grew deeper in November, putting the deficit at more than half a trillion dollars just two months into the fiscal year, the Treasury Department reported Thursday. A $182.6 shortfall for the month put red ink at $586.6 billion, some 28% higher than the year before. For the month alone, November was 5% higher than the same period in 2025."
-  },
-  {
-   "dt": "2026-12-11T03:36:23+08:00",
-   "title": "意外！美共和黨議員反 AI 基建 影響逾6兆元投資 牽動台廠出貨",
-   "link": "https://money.udn.com/money/story/5612/9933160",
-   "desc": "美國AI發展近期頻遇阻力，繼民主黨拋出反對AI基建的主張後，美國總統川普的高度擁護者、在共和黨備受矚目的參議員霍利（Josh Hawley）9日提案，要求在美新建及擴建AI資料中心暫停一年，除非能通過電力、用水、土地補償等「五關」。",
-   "src": "經濟日報",
-   "lead": "美國AI發展近期頻遇阻力，繼民主黨拋出反對AI基建的主張後，美國總統川普的高度擁護者、在共和黨備受矚目的參議員霍利（Josh Hawley）9日提案，要求在美新建及擴建AI資料中心暫停一年，除非能通過電力、用水、土地補償等「五關」。 霍利是第一個對AI基建投下反對票的共和黨參議員，他要求算力達20MW（百萬瓦）以上中小規模就要納管，估算將有106座AI基礎建案受阻或延後，衝擊1,980億美元投資。分析師指出，美國兩黨都出現「反AI基建」聲浪，光是此案就影響高達逾新台幣6兆元投資，牽動鴻海 （2317） 、緯創、英業達、廣達等台廠出貨。 霍利先前曾因高度擁護川普而受矚目，卻有意限制AI基建發展，引發關注。"
   }
  ],
  "countries": [
@@ -172,44 +172,44 @@
    "flag": "🇺🇸",
    "items": [
     {
-     "dt": "2026-12-10T22:56:14+00:00",
-     "title": "House Passes Measure to Limit Trump’s Power to Continue War With Iran",
-     "link": "https://www.nytimes.com/2026/12/10/us/politics/house-measure-limit-trump-war-powers.html",
-     "desc": "It was the 22nd time lawmakers voted on a resolution directing the president to end the war or win authorization for it.",
+     "dt": "2026-12-11T22:56:59+00:00",
+     "title": "Pentagon’s Efforts to Punish Mark Kelly Were Unlawful, Appeals Court Rules",
+     "link": "https://www.nytimes.com/2026/12/11/us/politics/pentagon-kelly-trump-appeals-ruling.html",
+     "desc": "By a 2-to-1 vote, a three-judge panel found that the retired Navy captain’s message to troops was not a directive to disobey lawful orders.",
      "src": "NYT Politics",
-     "lead": "It was the 22nd time lawmakers voted on a resolution directing the president to end the war or win authorization for it."
+     "lead": "By a 2-to-1 vote, a three-judge panel found that the retired Navy captain’s message to troops was not a directive to disobey lawful orders."
     },
     {
-     "dt": "2026-12-10T22:53:32+00:00",
-     "title": "Owl Attacks Persist Outside Boston, Despite Capture of Top Suspect",
-     "link": "https://www.nytimes.com/2026/12/10/us/owl-attacks-brookline-massachusetts.html",
-     "desc": "Officials felt they had caught an aggressive owl that was behind dozens of attacks in Brookline, Mass. But residents are still reporting attacks to the police.",
+     "dt": "2026-12-11T22:56:30+00:00",
+     "title": "Of All the Trains on the Northeast Corridor, Joe Biden Walked Onto Mine",
+     "link": "https://www.nytimes.com/2026/12/10/us/politics/biden-amtrak-train.html",
+     "desc": "The former president plopped himself down on the Acela only to find out that his seatmate was a New York Times White House correspondent.",
+     "src": "NYT Politics",
+     "lead": "The former president plopped himself down on the Acela only to find out that his seatmate was a New York Times White House correspondent."
+    },
+    {
+     "dt": "2026-12-11T22:50:38+00:00",
+     "title": "The mosque is a large, primarily Black congregation in the Old North Milwaukee neighborhood.",
+     "link": "https://www.nytimes.com/live/2026/12/11/us/milwaukee-shooting-islamic-center/the-mosque-is-a-large-primarily-black-congregation-in-the-old-north-milwaukee-neighborhood",
+     "desc": "Police officers stand outside the Islamic Dawah Center on Friday in Milwaukee.",
      "src": "NYT US",
-     "lead": "Officials felt they had caught an aggressive owl that was behind dozens of attacks in Brookline, Mass. But residents are still reporting attacks to the police."
+     "lead": "Police officers stand outside the Islamic Dawah Center on Friday in Milwaukee."
     },
     {
-     "dt": "2026-12-10T22:43:52+00:00",
-     "title": "Judge Orders Afghan Migrant’s Release as U.S. Push for Deportation Stalls",
-     "link": "https://www.nytimes.com/2026/12/10/us/politics/judge-orders-afghan-migrants-release-as-us-push-for-deportation-stalls.html",
-     "desc": "The case of Sardar Akbari, an Afghan national, highlights the controversy over deportees who could face torture or persecution by foreign governments.",
-     "src": "NYT Politics",
-     "lead": "The case of Sardar Akbari, an Afghan national, highlights the controversy over deportees who could face torture or persecution by foreign governments."
+     "dt": "2026-12-11T22:47:34+00:00",
+     "title": "In Georgia, a Growing Mosque Faces a Wave of anti-Muslim Backlash",
+     "link": "https://www.nytimes.com/2026/12/11/us/georgia-mosque-islamic-center-threats.html",
+     "desc": "An Islamic center submitted plans this year to expand its building. Then anti-Muslim activists caught wind, and the city of Loganville spiraled.",
+     "src": "NYT US",
+     "lead": "An Islamic center submitted plans this year to expand its building. Then anti-Muslim activists caught wind, and the city of Loganville spiraled."
     },
     {
-     "dt": "2026-12-10T16:30:09-05:00",
-     "title": "Rep. Chris Deluzio privately says he plans to run for Fetterman’s Senate seat",
-     "link": "https://www.politico.com/news/2026/12/10/chris-deluzio-fetterman-senate-seat-01205164",
-     "desc": "He’s told several people he plans to launch his campaign in January.",
+     "dt": "2026-12-11T08:19:47-05:00",
+     "title": "The nation’s cartoonists on the week in politics",
+     "link": "https://www.politico.com/gallery/2026/12/11/the-nations-cartoonists-on-the-week-in-politics-01206157",
+     "desc": "Every week political cartoonists throughout the country and across the political spectrum apply their ink-stained skills to capture the foibles, memes, hypocrisies and other head-slapping events in the world of politics. The fruits of these labors are hundreds of cartoons that entertain and enrage readers of all political stripes. Here's an offering of the best of this week's crop, picked fresh off the Toonosphere. Edited by Matt Wuerker.",
      "src": "Politico",
-     "lead": "He’s told several people he plans to launch his campaign in January."
-    },
-    {
-     "dt": "2026-12-10T05:55:00-05:00",
-     "title": "Democratic advisers to 2028 hopefuls meet Labour officials in London",
-     "link": "https://www.politico.com/news/2026/12/10/democrats-labour-presidential-2028-01202405",
-     "desc": "The allied operatives are expected to share lessons learned from campaigning and governing at a historic moment for both center-left parties.",
-     "src": "Politico",
-     "lead": "The allied operatives are expected to share lessons learned from campaigning and governing at a historic moment for both center-left parties."
+     "lead": "Every week political cartoonists throughout the country and across the political spectrum apply their ink-stained skills to capture the foibles, memes, hypocrisies and other head-slapping events in the world of politics."
     }
    ]
   },
@@ -219,36 +219,36 @@
    "flag": "🇨🇳",
    "items": [
     {
-     "dt": "2026-12-10T22:00:13+00:00",
-     "title": "China, US unlikely to reach Miami consensus on military crisis communication, sources say",
-     "link": "https://www.scmp.com/news/china/military/article/3377543/china-us-unlikely-reach-miami-consensus-military-crisis-communication-sources-say",
-     "desc": "Washington and Beijing are in discussions to finalise a draft agreement on military crisis communication and prevention but it is unlikely their leaders will reach a consensus during talks in Miami next week, according to sources. One person with direct knowledge of the discussions said the defence-focused memorandum of understanding (MOU) may not be ready to announce when US President Donald Trump and Chinese leader Xi Jinping meet on the sidelines of the Group of 20 (G20) summit, and it was...",
+     "dt": "2026-12-11T19:39:46+00:00",
+     "title": "US voters want engagement with Beijing, not a war over Taiwan, new poll finds",
+     "link": "https://www.scmp.com/news/us/article/3377808/us-voters-want-engagement-beijing-not-war-over-taiwan-new-poll-finds",
+     "desc": "A new poll suggests American voters favour a less confrontational approach to China, reinforcing signs of a warming in US public attitudes towards Beijing seen in other recent surveys. It also finds that voters remain reluctant to risk war with Beijing over Taiwan. The findings come days before Presidents Donald Trump and Xi Jinping meet on the G20 sidelines in Miami for their fourth encounter this year. The pair have struck a notably warm public tone even as Washington and Beijing jockey for...",
      "src": "SCMP China",
-     "lead": "But two sides are said to be holding intense negotiations to finalise a draft agreement and a breakthrough cannot be ruled out However, the source added that both sides were holding intense negotiations at the moment and a breakthrough could not be ruled out."
+     "lead": "The new findings come amid a year of leaderly chumminess, even as anti-China rhetoric hardens in Washington"
     },
     {
-     "dt": "2026-12-10T21:30:07+00:00",
-     "title": "Is Kim leaning towards Deng Xiaoping-style reforms in North Korea?",
-     "link": "https://www.scmp.com/opinion/asia-opinion/article/3377188/kim-leaning-towards-deng-xiaoping-style-reforms-north-korea",
-     "desc": "North Korean leader Kim Jong-un’s recent state visit to China raises a question that has hovered over the Korean peninsula for more than four decades: is North Korea finally prepared to attempt the kind of economic transformation that Deng Xiaoping launched in China in the late 1970s? It was the first state visit by a North Korean leader in over 40 years, and the emphasis on developmental themes invites a reading that goes beyond routine alliance management. Is it possible that Pyongyang is...",
+     "dt": "2026-12-11T18:59:20+00:00",
+     "title": "US trade chief accuses China, allies of distorting trade ahead of G20 summit",
+     "link": "https://www.scmp.com/news/china/diplomacy/article/3377807/us-trade-chief-accuses-china-allies-distorting-trade-ahead-g20-summit",
+     "desc": "US Trade Representative Jamieson Greer on Thursday accused China and American allies of distorting global trade while defending Washington’s use of tariffs, setting a combative tone as Washington hosts leaders of the Group of 20 (G20) economies, including China, next week in Miami. “China, which pursues policies that distort domestic and global markets, is the biggest contributor to structural excess capacity and production on the planet,” Greer wrote in a Financial Times editorial. Greer added...",
      "src": "SCMP China",
-     "lead": "China’s rise next door has become impossible to ignore even as conditions shift to make a different calculation in Pyongyang more plausible North Korean leader Kim Jong-un’s recent state visit to China raises a question that has hovered over the Korean peninsula for more than four decades: is North Korea finally prepared to attempt the kind of economic trans…"
+     "lead": "Jamieson Greer also claims Beijing’s successive five-year plans have worked, leaving China dominant in global production across key sectors “China, which pursues policies that distort domestic and global markets, is the biggest contributor to structural excess capacity and production on the planet,” Greer wrote in a Financial Times editorial."
     },
     {
-     "dt": "2026-12-10T20:25:27+00:00",
-     "title": "China biotech curbs could hurt US patients, Republican lawmaker warns",
-     "link": "https://www.scmp.com/news/china/diplomacy/article/3377652/china-biotech-curbs-could-hurt-us-patients-republican-lawmaker-warns",
-     "desc": "A Republican lawmaker who sponsored legislation restricting US investment in China warned on Thursday that overly broad curbs on biotechnology investment could delay Americans’ access to new treatments and weaken US competitiveness, urging Washington to preserve pharmaceutical partnerships that benefit American patients. Congressman Andy Barr said the US Treasury Department should distinguish between transactions that transfer sensitive American capabilities to China and arrangements that bring...",
+     "dt": "2026-12-11T14:00:09+00:00",
+     "title": "Geologists now believe China’s rare earth reserves are ‘enough to last thousands of years’",
+     "link": "https://www.scmp.com/news/china/science/article/3377701/geologists-now-believe-chinas-rare-earth-reserves-are-enough-last-thousands-years",
+     "desc": "Kenya has named a US-led consortium its preferred bidder for the Mrima Hill rare earth project, after two shortlisted Chinese companies withdrew from the bidding. Preliminary estimates put the overall deposits at more than 105 million tonnes, including both niobium and rare earth mineralisation, potentially worth up to 8.18 trillion Kenyan shillings (about US$63 billion). Australian miner RareX challenged the November 19 announcement, which resulted in the tender process being suspended over...",
      "src": "SCMP China",
-     "lead": "Andy Barr, a sponsor of outbound investment restrictions, urges Treasury to preserve drug partnerships that strengthen American innovation “I think it’s important as the Treasury finalises these rules that they do not unnecessarily restrict or overly restrict biopharmaceutical activities that actually strengthen American innovation and ultimately benefit Ame…"
+     "lead": "Two Chinese firms withdraw from Kenya’s rare earth project as a new study suggests Beijing’s reserves stand at 90% of the global total Preliminary estimates put the overall deposits at more than 105 million tonnes, including both niobium and rare earth mineralisation, potentially worth up to 8.18 trillion Kenyan shillings (about US$63 billion)."
     },
     {
-     "dt": "2026-12-10T18:49:41+00:00",
-     "title": "Trump’s cyber pick defends Pentagon audit pause amid China spying concerns",
-     "link": "https://www.scmp.com/news/china/diplomacy/article/3377649/trumps-cyber-pick-defends-pentagon-audit-pause-amid-china-spying-concerns",
-     "desc": "US President Donald Trump’s nominee for national cyber director defended delaying independent cybersecurity checks for defence contractors on Thursday, disputing accusations that the move made it easier for China and Russia to steal sensitive military information. Kirsten Davies, the Pentagon’s chief information officer, told the US Senate Homeland Security and Governmental Affairs Committee that suppliers needed continuous monitoring and stronger protection for manufacturing systems,...",
+     "dt": "2026-12-11T13:00:13+00:00",
+     "title": "Chinese social media hits out at Barack Obama over silence on Jacky Liang’s killing",
+     "link": "https://www.scmp.com/news/china/diplomacy/article/3377731/chinese-social-media-hits-out-barack-obama-over-silence-jacky-liangs-killing",
+     "desc": "Former US president Barack Obama has come under fire from Chinese social media users for not publicly commenting on the murder of chef Jacky Liang Jiecai in New York, with some accusing him of applying double standards to racial injustice. The backlash intensified after Obama shared his annual list of favourite films, books and music of the year on social media on Wednesday, with comments flooding in questioning why he had not addressed the death of the 42-year-old on the New York subway. Three...",
      "src": "SCMP China",
-     "lead": "Kirsten Davies argues for continuous monitoring of military suppliers as senator says delayed checks could aid China and Russia Trump tapped Davies for the new role, which she has held as acting national cyber director since last month, replacing Sean Cairncross, who was dismissed after a series of major outages that disrupted air travel, banking and classif…"
+     "lead": "Some internet users contrasted the former president’s silence with his statements about the murder of George Floyd in 2020 The backlash intensified after Obama shared his annual list of favourite films, books and music of the year on social media on Wednesday, with comments flooding in questioning why he had not addressed the death of the 42-year-old on the…"
     },
     {
      "dt": "2026-12-10T00:00:00+00:00",
@@ -266,44 +266,44 @@
    "flag": "🇩🇪",
    "items": [
     {
-     "dt": "2026-12-10T22:15:03+00:00",
-     "title": "UK, Germany and welcome Eisenkot government; top EU diplomat speaks with FM Lapid",
-     "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQZUVyUWtNNVpPVHJQeGlxcVVEcTNfWmpycFZKN2dsX3Z0VXEzWlRSZlRhVGtjSC1tUTZqX05tc2dmSFRrYTBhSHhoX1h4VmJOb1YtQmpGWmtDajRacHRtbHFEUVRLRFJhS0dwc3hDQkVLeEM0cm9sM3JzazRua3dmTmVzWmg5aDFoRThnVl9JQ3RGVEdxVThWSXhKbjRGZUdLQUJnaGs5cDVNeElYVVRwTE9jcmNEQXZxUk5sNTdHdG13NW8?oc=5",
-     "desc": "UK, Germany and welcome Eisenkot government; top EU diplomat speaks with FM Lapid The Times of Israel",
-     "src": "The Times of Israel",
+     "dt": "2026-12-11T22:51:05+00:00",
+     "title": "Germany's Premiers Shut Out First AfD Leader From Backroom Talks as Party Ban Push Advances",
+     "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQb1ZOR1k3QlRreXRrRjdtZG44TnFlWi1fT0RBVXJqTW93X3BZWFBKQXZ0UVJRVk13cVFKdVdXYk41S3pHaXFMdDBHa1hYX203a2c4RlZacE1kSk5jQ0JRX0duSzZScE15d284QVJjWEM2am15UTdYRFdzY0lUWjNlXzNCeF85YkFrcnhucWhB?oc=5",
+     "desc": "Germany's Premiers Shut Out First AfD Leader From Backroom Talks as Party Ban Push Advances Latin Times",
+     "src": "Latin Times",
      "lead": ""
     },
     {
-     "dt": "2026-12-10T18:31:01+00:00",
-     "title": "Far-right AfD victory shakes up German politics",
-     "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQSndYQ1pIU1p3ZExsY2xISXpvWlA4Y2pZU2JRTGdOUDg5UkRzM1c4OG4wbTNaaF9waWJOTi1XM3pmNFF3MXNBa2hfVjNvYzBwOE5IY3ZVbWZPYjF3ZDdOMFRxdlc4NkpSby1XcEpoc1Y3SEI4cFZqdThubDBLZnlPUzBnVVdyNlFRUzVvVw?oc=5",
-     "desc": "Far-right AfD victory shakes up German politics DW.com",
+     "dt": "2026-12-11T21:22:00+00:00",
+     "title": "Ukraine: Zelenskyy backs holiday ceasefires announced by Trump",
+     "link": "https://www.dw.com/en/ukraine-zelenskyy-backs-holiday-ceasefires-announced-by-trump/live-80204878?maca=en-rss-en-ger-1023-rdf",
+     "desc": "Donald Trump had earlier said that Vladimir Putin had agreed to two end-of-year ceasefires. It comes after Ukraine blamed Russia for a car bomb in Kyiv that killed a commander and other military personnel. DW has more.",
+     "src": "DW Germany",
+     "lead": "Donald Trump had earlier said that Vladimir Putin had agreed to two end-of-year ceasefires. It comes after Ukraine blamed Russia for a car bomb in Kyiv that killed a commander and other military personnel. DW has more. Russian strikes on the southern city of Zaporizhzhia killed at least 25 people and wounded 11 others, Ukrainian officials said Friday."
+    },
+    {
+     "dt": "2026-12-11T18:45:37+00:00",
+     "title": "German Finance Minister to Give Up SPD Party Leadership",
+     "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPd0ZCM1VVU0NyaDI4eVVPTVE1VDFMX2pwUmNVUnlwVi1NRnBsZEtDS3E0czBfZUVmb1pGcnNKOG1QSUFsaXRWdEo5aDhKME9BVTRrYzE4dk0tV2txUkNuQnlQWUhfekZGeEpEMEh4c3VRU2lra0hlMTNNQzBBOFBfcmw1Ymp4dG5kLXl0RVd3NDRWaXVZajdxTFBaX3phUHRELUpsR2lTTll4QQ?oc=5",
+     "desc": "German Finance Minister to Give Up SPD Party Leadership Bloomberg",
+     "src": "Bloomberg",
+     "lead": ""
+    },
+    {
+     "dt": "2026-12-11T16:41:00+00:00",
+     "title": "Germany: Vice Chancellor Klingbeil to step down as SPD chief",
+     "link": "https://www.dw.com/en/germany-vice-chancellor-klingbeil-to-step-down-as-spd-chief/a-80204626?maca=en-rss-en-ger-1023-rdf",
+     "desc": "Lars Klingbeil will not run for re-election as co-chair of Germany's Social Democratic Party, which is set to elect a new leadership duo in January. Klingbeil intends to continue as vice chancellor and finance minister.",
+     "src": "DW Germany",
+     "lead": "Lars Klingbeil will not run for re-election as co-chair of Germany's Social Democratic Party, which is set to elect a new leadership duo in January. Klingbeil intends to continue as vice chancellor and finance minister."
+    },
+    {
+     "dt": "2026-12-11T15:59:13+00:00",
+     "title": "New AfD State Premier Ulrich Siegmund shakes Berlin's political establishment",
+     "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNeV9GOGlmdWRKb2xINEJXY2pzSmFzbTJmdkdkY21PaXNqWk0wdk4zNjNoaG1jLVhfOGRGR1JBMGI1NXlHTXdiODBqQUQ2VGt2LTBzdVlwQnF5YW5BZDJDdEwxekpHT1l4TFdIRDVESnZBcDl4cEFZR1hCTFZWeEpFWmFCaUZ5T1FCU2dXc1E0UmpNMkM4cEhJMtIBmAFBVV95cUxOblZsZWxVQXFTcnJ1d3N5Wmg2SC03V1BtdXhBOGlWTGNjUHVMS21oQng2b0kyc2JXYk92bExNaVdoN1lmUHVDUUl0R01FM2dOcDVMYi11eTFZX2FTNFFGSHdZbmhvMUF3SldNTXhNUW51SWVrREhRdnRTX3VqTHZYLUFEQWJHSWRsaHVhbGJEMVY0a0U0LWkyMQ?oc=5",
+     "desc": "New AfD State Premier Ulrich Siegmund shakes Berlin's political establishment DW.com",
      "src": "DW.com",
      "lead": ""
-    },
-    {
-     "dt": "2026-12-10T17:24:35+00:00",
-     "title": "Downbeat mood permeates meeting of German governors as AfD politician attends for the first time",
-     "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5hZ0Jra0dSNWhTaFhjQ19TMWJORlRnampMd0pzZ0RTTkl4OGVrVVpaOUtTTktXUnJ3S3ZxV05CNkpTTGdkRzdLcGJNa1I5aHFocFk4X09rS2JIRENaWmszMmlnR1AzQ2VY?oc=5",
-     "desc": "Downbeat mood permeates meeting of German governors as AfD politician attends for the first time Boston Herald",
-     "src": "Boston Herald",
-     "lead": ""
-    },
-    {
-     "dt": "2026-12-10T15:11:00+00:00",
-     "title": "Jewish voices sound alarm as far-right AfD takes power in German state",
-     "link": "https://www.dw.com/en/jewish-voices-sound-alarm-as-far-right-afd-takes-power-in-german-state/a-80191629?maca=en-rss-en-ger-1023-rdf",
-     "desc": "Jews in Germany have reacted to the Alternative for Germany's rise to power in Saxony-Anhalt with mounting concern, dwindling confidence and cynicism.",
-     "src": "DW Germany",
-     "lead": "Jews in Germany have reacted to the Alternative for Germany's rise to power in Saxony-Anhalt with mounting concern, dwindling confidence and cynicism. As Germany's first state premier of the far-right Alternative for Germany party (AfD) was elected in Saxony-Anhalt's state parliament, Ron Dekel grabbed the media spotlight."
-    },
-    {
-     "dt": "2026-12-10T14:33:00+00:00",
-     "title": "Far-right AfD moves to cancel regional broadcaster contract",
-     "link": "https://www.dw.com/en/far-right-afd-moves-to-cancel-regional-broadcaster-contract/a-80192804?maca=en-rss-en-ger-1023-rdf",
-     "desc": "The motion to withdraw from MDR comes days after the AfD's Ulrich Siegmund was elected premier of Saxony-Anhalt. The far-right party has accused German public broadcasting of being biased and called for cuts in funding.",
-     "src": "DW Germany",
-     "lead": "The motion to withdraw from MDR comes days after the AfD's Ulrich Siegmund was elected premier of Saxony-Anhalt. The far-right party has accused German public broadcasting of being biased and called for cuts in funding."
     }
    ]
   },
@@ -313,44 +313,44 @@
    "flag": "🇯🇵",
    "items": [
     {
-     "dt": "2026-12-10T21:38:00+09:00",
-     "title": "Putin doubles down on Ukraine war aims as Russians ask when it will end",
-     "link": "https://www.japantimes.co.jp/news/2026/12/10/world/russia-ukraine-war-aims/",
-     "desc": "Speaking during his annual question-and-answer session with the Russian people, Putin talked up what he said was Russia's battlefield success.",
+     "dt": "2026-12-12T01:05:00+09:00",
+     "title": "‘Grand Theft Auto VI’ caps record-breaking run with top Game Awards win",
+     "link": "https://www.japantimes.co.jp/culture/2026/12/12/entertainment-news/game-awards-gta6/",
+     "desc": "After dominating the year's nominations, Rockstar's blockbuster took home eight honors, including best narrative, music and game direction.",
      "src": "Japan Times",
-     "lead": "Speaking during his annual question-and-answer session with the Russian people, Putin talked up what he said was Russia's battlefield success."
+     "lead": "After dominating the year's nominations, Rockstar's blockbuster took home eight honors, including best narrative, music and game direction."
     },
     {
-     "dt": "2026-12-10T21:01:00+09:00",
-     "title": "Japan’s same-sex marriage advocates pin hopes on Supreme Court",
-     "link": "https://www.japantimes.co.jp/news/2026/12/10/japan/society/japan-same-sex-marriage-hopes/",
-     "desc": "Five of six high court rulings across the country so far have found that denying marital status to gay couples is unconstitutional.",
+     "dt": "2026-12-11T18:58:00+09:00",
+     "title": "Punch the viral monkey dies at the age of 1",
+     "link": "https://www.japantimes.co.jp/news/2026/12/11/japan/punch-monkey-dies/",
+     "desc": "Punch was diagnosed with balantidiasis, a rare intestinal infection, after zoo keepers found he had lost his appetite, the mayor of Ichikawa said.",
      "src": "Japan Times",
-     "lead": "Five of six high court rulings across the country so far have found that denying marital status to gay couples is unconstitutional."
+     "lead": "Punch was diagnosed with balantidiasis, a rare intestinal infection, after zoo keepers found he had lost his appetite, the mayor of Ichikawa said."
     },
     {
-     "dt": "2026-12-10T20:22:00+09:00",
-     "title": "Costa Rica’s famed blue zone is losing its longevity",
-     "link": "https://www.japantimes.co.jp/news/2026/12/10/world/science-health/costa-rica-blue-zone-dwindle/",
-     "desc": "A generational lifestyle shift is unfolding in Nicoya, Costa Rica, and it appears to be affecting the area's famed longevity.",
+     "dt": "2026-12-11T17:56:00+09:00",
+     "title": "Rakuten Securities offers ¥2,000 to some customers affected by recent data breach",
+     "link": "https://www.japantimes.co.jp/business/2026/12/11/companies/rakuten-securities-press-conference/",
+     "desc": "The company president apologized for the failure and for the delay in holding a news conference.",
      "src": "Japan Times",
-     "lead": "A generational lifestyle shift is unfolding in Nicoya, Costa Rica, and it appears to be affecting the area's famed longevity."
+     "lead": "The company president apologized for the failure and for the delay in holding a news conference."
     },
     {
-     "dt": "2026-12-10T20:03:00+09:00",
-     "title": "The private company at the center of Trump’s strategic minerals plan",
-     "link": "https://www.japantimes.co.jp/business/2026/12/10/private-company-trump-minerals/",
-     "desc": "Vault has since evolved into more of a financial tool than an emergency stockpile.",
+     "dt": "2026-12-11T17:41:00+09:00",
+     "title": "Nagoya court awards damages in lawsuit over detained Sri Lankan woman’s death",
+     "link": "https://www.japantimes.co.jp/news/2026/12/11/japan/crime-legal/sri-lankan-detainee-death-ruling/",
+     "desc": "The plaintiffs' lawyer said it was the first time the government was found responsible for causing a death at an immigration detention center.",
      "src": "Japan Times",
-     "lead": "Vault has since evolved into more of a financial tool than an emergency stockpile."
+     "lead": "The plaintiffs' lawyer said it was the first time the government was found responsible for causing a death at an immigration detention center."
     },
     {
-     "dt": "2026-12-10T19:42:00+09:00",
-     "title": "Russian nuclear plant blast killed scientists behind experimental military project: documents",
-     "link": "https://www.japantimes.co.jp/news/2026/12/10/world/russian-nuclear-blast-scientists-killed/",
-     "desc": "The obituaries also revealed that six people were killed in the blast on Dec. 3, higher than the figure of five given by Russian officials.",
+     "dt": "2026-12-11T17:40:00+09:00",
+     "title": "Parliament set for extension as time runs out for debate on seat-cut bill",
+     "link": "https://www.japantimes.co.jp/news/2026/12/11/japan/politics/parliament-extension/",
+     "desc": "Disagreements over the food tax cut bill and a ministerial scandal have stalled deliberations on the seat-cut bill.",
      "src": "Japan Times",
-     "lead": "The obituaries also revealed that six people were killed in the blast on Dec. 3, higher than the figure of five given by Russian officials."
+     "lead": "Disagreements over the food tax cut bill and a ministerial scandal have stalled deliberations on the seat-cut bill."
     }
    ]
   },
@@ -360,44 +360,44 @@
    "flag": "🇮🇳",
    "items": [
     {
-     "dt": "2026-12-11T04:04:37+05:30",
-     "title": "Modi congratulates Israel’s new Prime Minister Eisenkot, hails India’s ‘enduring friendship’",
-     "link": "https://www.thehindu.com/news/national/modi-congratulates-israels-new-prime-minister-eisenkot-hails-indias-enduring-friendship/article71801664.ece",
-     "desc": "“I look forward to working with him to take our Special Strategic Partnership to new heights for the benefit of our peoples and for regional peace and stability,” Prime Minister Narendra Modi wrote in a post on X.",
+     "dt": "2026-12-12T04:25:34+05:30",
+     "title": "Mumbai school transport operators threaten December 18 strike; 2,000 vehicles likely to be affected",
+     "link": "https://www.thehindu.com/news/cities/mumbai/mumbai-school-transport-operators-threaten-december-18-strike-2000-vehicles-likely-to-be-affected/article71803574.ece",
+     "desc": "Federation seeks extension of vehicle age limit, relaxation of mandatory sprinkler requirements in smaller school vans; Transport Commissioner Rajesh Narvekar says demands will be examined",
      "src": "The Hindu",
      "lead": "Account subscription benefits alongside Premium Stories, Editorials, Opinions and more. Unlock these with Subscription The View From India Looking at World Affairs from the Indian perspective. First Day First Show News and reviews from the world of cinema and streaming. Today's Cache Your download of the top 5 technology stories of the day."
     },
     {
-     "dt": "2026-12-11T03:50:51+05:30",
-     "title": "Haryana Police brings back 17 criminals through deportation, extradition in 2026",
-     "link": "https://www.thehindu.com/news/national/haryana/haryana-police-brings-back-17-criminals-through-deportation-extradition-in-2026/article71800470.ece",
-     "desc": "Among the high-profile detentions and extraditions facilitated by the Haryana Special Task Force (STF) are those of Himanshu Bhau, Neeraj Faridpuria, Lakhwinder Singh alias Lakha and Sunil Sardhania.",
-     "src": "The Hindu",
-     "lead": "Account subscription benefits alongside Premium Stories, Editorials, Opinions and more. Unlock these with Subscription The View From India Looking at World Affairs from the Indian perspective. First Day First Show News and reviews from the world of cinema and streaming. Today's Cache Your download of the top 5 technology stories of the day."
-    },
-    {
-     "dt": "2026-12-11T03:32:28+05:30",
-     "title": "\"Should've Been More Careful\": Jensen Huang Apologises For Security Lapse",
-     "link": "https://www.ndtv.com/world-news/nvidia-ceo-jensen-huang-apologises-for-security-lapse-12447650#publisher=newsstand",
-     "desc": "Jensen Huang said his affair with a Chinese businesswoman who US officials believe was a spy for Beijing and his use of his personal devices while visiting China were \"mistakes\" he is making sure will not happen again.",
+     "dt": "2026-12-12T04:11:34+05:30",
+     "title": "\"Would Like To Avoid Returning To War\": Zelensky Backs 'Holiday Ceasefire'",
+     "link": "https://www.ndtv.com/world-news/ukraine-president-volodymyr-zelensky-backs-holiday-ceasefire-after-trump-putin-call-12452563#publisher=newsstand",
+     "desc": "In a statement posted on X following a phone call which he said lasted more than 50 minutes with US President Donald Trump, Zelensky noted three separate truce periods spanning nine days are currently under discussion.",
      "src": "NDTV",
-     "lead": "Jensen Huang said his affair with a Chinese businesswoman who US officials believe was a spy for Beijing and his use of his personal devices while visiting China were \"mistakes\" he is making sure will not happen again."
+     "lead": "In a statement posted on X following a phone call which he said lasted more than 50 minutes with US President Donald Trump, Zelensky noted three separate truce periods spanning nine days are currently under discussion."
     },
     {
-     "dt": "2026-12-11T03:26:29+05:30",
-     "title": "J&K Police’s special cell raids 14 locations in Anantnag policeman killing case",
-     "link": "https://www.thehindu.com/news/national/jammu-and-kashmir/jk-polices-special-cell-raids-14-locations-in-anantnag-policeman-killing-case/article71800409.ece",
-     "desc": "Head Constable Ashiq Hussain Qureshi, of the 3rd Battalion India Reserve Police (IRP), was killed at Kotwal Gali, Anantnag earlier this year",
+     "dt": "2026-12-12T04:04:50+05:30",
+     "title": "Deputy Chief Minister Eknath Shinde’s visit to religious leader sparks outrage",
+     "link": "https://www.thehindu.com/news/national/maharashtra/deputy-chief-minister-eknath-shindes-visit-to-religious-leader-sparks-outrage/article71804919.ece",
+     "desc": "After the video of Mr. Shinde siting and conversing with the Bhaiyyaji Sarkar went viral, it triggered controversy with opposition calling him enabler of superstition.",
      "src": "The Hindu",
      "lead": "Account subscription benefits alongside Premium Stories, Editorials, Opinions and more. Unlock these with Subscription The View From India Looking at World Affairs from the Indian perspective. First Day First Show News and reviews from the world of cinema and streaming. Today's Cache Your download of the top 5 technology stories of the day."
     },
     {
-     "dt": "2026-12-11T03:16:15+05:30",
-     "title": "US House Blocks $1.15 Trillion Defence Bill Amid Iran War Dispute",
-     "link": "https://www.ndtv.com/world-news/us-house-blocks-1-15-trillion-defence-bill-amid-iran-war-dispute-12447623#publisher=newsstand",
-     "desc": "Democrats opposed the legislation's enormous price tag and its failure to restrict funding for offensive military operations against Iran.",
+     "dt": "2026-12-12T03:45:22+05:30",
+     "title": "World's Oldest Person, Ethel Caterham, Dies In UK At 117",
+     "link": "https://www.ndtv.com/world-news/worlds-oldest-person-ethel-caterham-dies-in-uk-at-117-12452534#publisher=newsstand",
+     "desc": "Ethel Caterham from Britain died \"peacefully in her sleep\" on Thursday at the English care home where she lived, aged 117 years and 111 days, LongeviQuest said.",
      "src": "NDTV",
-     "lead": "Democrats opposed the legislation's enormous price tag and its failure to restrict funding for offensive military operations against Iran."
+     "lead": "Ethel Caterham from Britain died \"peacefully in her sleep\" on Thursday at the English care home where she lived, aged 117 years and 111 days, LongeviQuest said."
+    },
+    {
+     "dt": "2026-12-12T03:37:01+05:30",
+     "title": "Triple talaq forwarded on video message to wife prompts police case in Kashmir’s Bandipora",
+     "link": "https://www.thehindu.com/news/national/jammu-and-kashmir/triple-talaq-forwarded-on-video-message-to-wife-prompts-police-case-in-kashmirs-bandipora/article71804875.ece",
+     "desc": "Initial reports suggested the woman, a resident of Gurez Valley’s Tulail, accused the husband of pronouncing instant triple talaq on a video",
+     "src": "The Hindu",
+     "lead": "Account subscription benefits alongside Premium Stories, Editorials, Opinions and more. Unlock these with Subscription The View From India Looking at World Affairs from the Indian perspective. First Day First Show News and reviews from the world of cinema and streaming. Today's Cache Your download of the top 5 technology stories of the day."
     }
    ]
   },
@@ -407,44 +407,44 @@
    "flag": "🇬🇧",
    "items": [
     {
-     "dt": "2026-12-10T22:42:17+00:00",
-     "title": "More than a dozen House Republicans sink key procedural vote on defense policy bill – US politics live",
-     "link": "https://www.theguardian.com/us-news/live/2026/dec/10/nvidia-jensen-huang-intelligence-committee-hearing-senate-mega-bill-trump-fbi-latest-news-updates",
-     "desc": "Lawmakers voted against the rule that would send the National Defense Authorization Act and the Foreign Intelligence Surveillance Act to the House floor for a full vote Sign up for the Breaking News US email Trump also gave faint and rare praise to Alexandria Ocasio-Cortez, the progressive congresswoman who announced she would run for US Senate in 2028. “I give her a lot of credit, she came from a different place in life, she was a bartender, we all know a lot of bartenders, and now she’ll be a senator most likely, so I give her a lot of credit,” Trump said. Continue reading...",
+     "dt": "2026-12-11T22:57:20+00:00",
+     "title": "One person dead and another injured after shooting at Milwaukee Islamic Da’wa Center",
+     "link": "https://www.theguardian.com/us-news/2026/dec/11/milwaukee-shooting-islamic-center",
+     "desc": "Videos circulating online show a man wearing tactical gear lying still on the ground as people surround him Milwaukee Islamic center shooting – latest updates One person is dead and another is wounded after being shot on Friday by an attacker at the Islamic Da’wa Center in Milwaukee, Wisconsin, according to authorities. Police said that a 19-year-old man carried out the attack at about 1.15pm after the mosque’s weekly Friday afternoon prayers. Continue reading...",
      "src": "Guardian UK",
-     "lead": "The US House just approved on a war powers resolution on Iran by a vote of 213-208 that “directs the President to remove U.S. Armed Forces from hostilities against Iran unless explicitly authorized by a declaration of war or a congressional authorization for use of military force against Iran.” The resolution was introduced by outgoing Republican congressman…"
+     "lead": "Videos circulating online show a man wearing tactical gear lying still on the ground as people surround him Milwaukee Islamic center shooting – latest updates One person is dead and another is wounded after being shot on Friday by an attacker at the Islamic Da’wa Center in Milwaukee , Wisconsin, according to authorities."
     },
     {
-     "dt": "2026-12-10T22:37:09+00:00",
-     "title": "Thomas Markle, Meghan’s father, pleads not guilty to child sexual abuse material charges",
-     "link": "https://www.theguardian.com/us-news/2026/dec/10/thomas-markle-meghan-plea",
-     "desc": "Federal authorities arrested the elder Markle last month after seizing trove of child sexual abuse material Thomas Markle, the estranged father of Meghan, Duchess of Sussex, pleaded not guilty to charges of possessing child sexual abuse images on Thursday in Los Angeles federal court. Markle, whose left leg was amputated after a stroke, sat in a wheelchair as a judge went through a series of routine questions aimed at making sure he understood the indictment and charges. Continue reading...",
+     "dt": "2026-12-11T22:48:21+00:00",
+     "title": "Maryland declares state of emergency as cyber-attacks affect government websites across US",
+     "link": "https://www.theguardian.com/us-news/2026/dec/11/maryland-ai-emergency-wes-moore",
+     "desc": "Governor Wes Moore declares emergency as state shut down unemployment insurance portal Maryland ’s governor, Wes Moore, declared a state of emergency on Friday in response to a wave of cyber-attacks that have forced multiple states across the US to shut down government websites in the preceding days. Moore, a Democrat, became the first governor to issue an emergency declaration in response to the attacks, clearing the way for Maryland to rapidly implement regulatory changes and deploy state resources to confront the cybersecurity threat. Continue reading...",
      "src": "Guardian UK",
-     "lead": "Federal authorities arrested the elder Markle last month after seizing trove of child sexual abuse material Thomas Markle, the estranged father of Meghan, Duchess of Sussex, pleaded not guilty to charges of possessing child sexual abuse images on Thursday in Los Angeles federal court."
+     "lead": "Governor Wes Moore declares emergency as state shut down unemployment insurance portal Maryland ’s governor, Wes Moore, declared a state of emergency on Friday in response to a wave of cyber-attacks that have forced multiple states across the US to shut down government websites in the preceding days."
     },
     {
-     "dt": "2026-12-10T22:34:31+00:00",
-     "title": "Don McLean, American Pie and Vincent singer-songwriter, dies aged 81",
-     "link": "https://www.theguardian.com/music/2026/dec/10/don-mclean-dies-american-pie",
-     "desc": "The musician, whose hit American Pie became one of the most debated songs of the 1970s, died of cardiac arrest Don McLean, the singer-songwriter whose enigmatic 1971 hit American Pie became one of the most enduring and debated songs in American music, has died at the age of 81. The Vincent singer died of cardiac arrest brought on by complications of heart disease on Thursday at Desert regional medical center in Palm Springs, California, his brand manager, Kirt Webster, confirmed. Continue reading...",
+     "dt": "2026-12-11T22:15:34+00:00",
+     "title": "Luke Littler’s world title defence starts with Kist cruise at Ally Pally’s Great Hall",
+     "link": "https://www.theguardian.com/sport/2026/dec/11/luke-littler-world-darts-championship-title-defence-first-round-christian-kist-alexandra-palace-great-hall",
+     "desc": "Defending champion makes smooth start as event shows popularity by selling out in return to darts’ historic venue There are usually a few signs Christmas is just around the corner. The temperature drops, the pubs get busier – and thousands of people descend on Alexandra Palace in fancy dress for the latest instalment of what has fast become the Luke Littler show. Yes, this is the PDC World Darts Championship in full technicolour: and this year, it is bigger and bolder than ever. Darts’ trajectory has become super-charged since Littler arrived on the scene three years ago with that unforgettable run to the final at Alexandra Palace. Since then, he has won back-to-back world titles, become a globally-renowned name – and the sport he fell in love with when he was just a toddler has unquestionably reaped the rewards too. Continue reading...",
      "src": "Guardian UK",
-     "lead": "The musician, whose hit American Pie became one of the most debated songs of the 1970s, died of cardiac arrest Don McLean, the singer-songwriter whose enigmatic 1971 hit American Pie became one of the most enduring and debated songs in American music, has died at the age of 81."
+     "lead": "Defending champion makes smooth start as event shows popularity by selling out in return to darts’ historic venue T here are usually a few signs Christmas is just around the corner. The temperature drops, the pubs get busier – and thousands of people descend on Alexandra Palace in fancy dress for the latest instalment of what has fast become the Luke Littler…"
     },
     {
-     "dt": "2026-12-10T21:08:33+00:00",
-     "title": "Tributes pour in for TV presenter Eamonn Holmes after he dies aged 67",
-     "link": "https://www.bbc.co.uk/news/articles/cy74l0vgjz4o?at_medium=RSS&at_campaign=rss",
-     "desc": "Holmes was one of the UK's best-known daytime TV hosts thanks to shows like This Morning and GMTV.",
+     "dt": "2026-12-11T22:00:53+00:00",
+     "title": "Driving tests facing disruption from strike action next week",
+     "link": "https://www.bbc.co.uk/news/articles/c6y0x4zdyx2po?at_medium=RSS&at_campaign=rss",
+     "desc": "The action could affect a range of driving tests although theory tests will go ahead as normal.",
      "src": "BBC UK",
-     "lead": "Tributes have poured in for one of the UK's best-known breakfast and daytime TV presenters Eamonn Holmes who has died aged 67. Belfast-born Holmes co-presented ITV's breakfast programme GMTV from 1993 to 2005, before presenting Sunrise on Sky News between 2005 and 2016."
+     "lead": "Learner drivers could have their practical tests cancelled next week as some examiners prepare to take strike action in England, Scotland and Wales. Members of the Public and Commercial Services (PCS) union plan to walk out on Thursday 17 December, the Driver and Vehicle Standards Agency (DVSA) has said."
     },
     {
-     "dt": "2026-12-10T20:12:24+00:00",
-     "title": "See if you can solve the GCHQ Christmas card challenge",
-     "link": "https://www.bbc.co.uk/news/articles/c5m2lppz194no?at_medium=RSS&at_campaign=rss",
-     "desc": "Jumbled Christmas lyrics feature in this year's list of famously tricky puzzles released by the intelligence agency.",
+     "dt": "2026-12-11T21:30:04+00:00",
+     "title": "Burnham releases list of 54 events showing dealings with Manchester City",
+     "link": "https://www.bbc.co.uk/news/articles/ckreglqz01e2o?at_medium=RSS&at_campaign=rss",
+     "desc": "Burnham has insisted details of his dealings with the club will show he \"acted in the right way\".",
      "src": "BBC UK",
-     "lead": "Puzzlers will need to decode jumbled Christmas lyrics and formulate a path for a new toy train in the national intelligence agency's annual festive challenge. GCHQ has released its 2026 Christmas card, which includes seven brainteasers and a final task designed to test problem-solving skills such as lateral thinking, mathematics and teamwork."
+     "lead": "Andy Burnham has published the details of 54 events and meetings involving figures from Manchester City football club, when he was mayor of Greater Manchester. The prime minister had promised to publish details of all his dealings with the club, whose Abu Dhabi owners were major property investors in the city during his time as mayor, following pressure from…"
     }
    ]
   },
@@ -454,28 +454,36 @@
    "flag": "🇫🇷",
    "items": [
     {
-     "dt": "2026-12-10T22:35:10+00:00",
-     "title": "'A sense of pride in Blackness and a sense of common purpose among Black people on the rise'",
-     "link": "https://www.france24.com/en/tv-shows/spotlight/20261210-a-sense-of-pride-in-blackness-and-a-sense-of-common-purpose-among-black-people-on-the-rise",
-     "desc": "François Picard is pleased to welcome Howard French, Professor, Graduate School of Journalism, Columbia University, Author of \"The Second Emancipation: Nkrumah, Pan-Africanism and Global Blackness at High Tide\". When Ghana gained independence from Britain in 1957, the event was closely followed by the African-American press and offered encouragement to those fighting for civil rights in the United States. French revisits this shared history in his book The Second Emancipation. He recalls how coverage of Kwame Nkrumah's rise was “an important source of fuel” to Martin Luther King and other American freedom fighters.",
-     "src": "France24 EN",
-     "lead": "François Picard is pleased to welcome Howard French, Professor, Graduate School of Journalism, Columbia University, Author of \"The Second Emancipation: Nkrumah, Pan-Africanism and Global Blackness at High Tide\". When Gha"
+     "dt": "2026-12-11T21:50:24+00:00",
+     "title": "Zelensky says proposed holiday ceasefires an opportunity to 'negotiate a lasting peace'",
+     "link": "https://www.france24.com/en/europe/20261211-zelensky-says-proposed-holiday-ceasefires-an-opportunity-to-negotiate-a-lasting-peace",
+     "desc": "Ukrainian President Volodymyr Zelensky on Friday said that he backed a pair of holiday ceasefires announced by the Kremlin and US President Donald Trump, marking a modest step forward in Trump’s attempts to wind down fighting in Ukraine. Zelensky added that the truce was \"a good opportunity to stop the war and negotiate a lasting peace\".",
+     "src": "© Roni Rekomaa, Reuters",
+     "lead": "Ukrainian President Volodymyr Zelensky on Friday said that he backed a pair of holiday ceasefires announced by the Kremlin and US President Donald Trump, marking a modest step forward in Trump’s attempts to wind down fig"
     },
     {
-     "dt": "2026-12-10T22:34:44+00:00",
-     "title": "Nvidia case a 'counterintelligence catastrophe': US lawmaker",
-     "link": "https://www.france24.com/en/nvidia-case-a-counterintelligence-catastrophe-us-lawmaker",
-     "desc": "Jim Himes, the top Democrat on the US House Intelligence Committee, said Thursday that the affair between Nvidia chief Jensen Huang and a woman suspected of links to Chinese intelligence was \"a counterintelligence catastrophe.\" Speaking after Huang appeared before the panel behind closed doors, Himes complained that \"we still don't know precisely who Alice Huang is. She's called a spy. She had contact apparently with the MSS,\" referring to China's Ministry of State Security. FRANCE 24's Fraser Jackson reports from Washington.",
+     "dt": "2026-12-11T21:21:54+00:00",
+     "title": "HRW urges probe into alleged war crimes in Tigray",
+     "link": "https://www.france24.com/en/tv-shows/eye-on-africa/20261211-hrw-urges-probe-into-alleged-war-crimes-in-tigray",
+     "desc": "First, the shelling of two towns in Tigray by the Ethiopian army in September left at least 62 civilians dead or wounded. Then, Nairobian residents urged to reduce water consumption or risk seeing the Kenyan capital run dry by April 2027. And, Malawi's foreign currency crisis is pushing the country's healthcare system to the brink. A major concern in a country that imports more than 80% of its medical and surgical supplies.",
      "src": "France24 EN",
-     "lead": "Jim Himes, the top Democrat on the US House Intelligence Committee, said Thursday that the affair between Nvidia chief Jensen Huang and a woman suspected of links to Chinese intelligence was \"a counterintelligence catast"
+     "lead": "First, the shelling of two towns in Tigray by the Ethiopian army in September left at least 62 civilians dead or wounded. Then, Nairobian residents urged to reduce water consumption or risk seeing the Kenyan capital run"
     },
     {
-     "dt": "2026-12-10T22:15:25+00:00",
-     "title": "Nvidia unveils AI chip supply overhaul to stop China diversion",
-     "link": "https://www.france24.com/en/tv-shows/a-propos/20261210-nvidia-unveils-ai-chip-supply-overhaul-to-stop-china-diversion",
-     "desc": "Nvidia chief Jensen Huang pledged Thursday to overhaul how the US chip giant supplies advanced AI systems to cloud providers, saying it would retain ownership of the equipment to prevent sensitive technology being diverted to China. \"Compliance alone is not enough,\" Huang said in a statement prepared for a closed-door congressional intelligence hearing, announcing that Nvidia would introduce a new regime of physical inspections and monitoring of equipment locations while requiring cloud providers to identify end users and obtain necessary US export licenses. FRANCE 24's Sharon Gaffney speaks with Chee Meng Tan, Assistant Professor of Business Economics at the University of Nottingham, Malaysia.",
+     "dt": "2026-12-11T20:37:07+00:00",
+     "title": "Two people, including suspected shooter, reported dead at Milwaukee Islamic Center",
+     "link": "https://www.france24.com/en/americas/20261211-shooting-at-milwaukee-islamic-center-appears-to-have-multiple-victims-says-mayor-s-office",
+     "desc": "Police were responding Friday to a shooting at the Islamic Dawa Center in Milwaukee, where there were possibly \"multiple victims”, according to the mayor’s office. So far, two people, including the suspected shooter, were reported dead while a third person was injured.",
+     "src": "© Bryan Olin Dozier, Anadolu via AFP",
+     "lead": "Police were responding Friday to a shooting at the Islamic Dawa Center in Milwaukee, where there were possibly \"multiple victims”, according to the mayor’s office. So far, two people, including the suspected shooter, wer"
+    },
+    {
+     "dt": "2026-12-11T20:03:13+00:00",
+     "title": "The growing might of the radical right, Putin’s “Blinkers” & The Eisenkot Era.",
+     "link": "https://www.france24.com/en/tv-shows/the-world-this-week/20261211-the-growing-might-of-the-radical-right-putin-s-blinkers-the-eisenkot-era",
+     "desc": "On the penultimate The World This Week of the Year, we examine:",
      "src": "France24 EN",
-     "lead": "Nvidia chief Jensen Huang pledged Thursday to overhaul how the US chip giant supplies advanced AI systems to cloud providers, saying it would retain ownership of the equipment to prevent sensitive technology being divert"
+     "lead": "On the penultimate The World This Week of the Year, we examine:"
     },
     {
      "dt": "2026-12-09T16:10:54+00:00",
@@ -484,14 +492,6 @@
      "desc": "Fuelled by the oil shock in 1973, France's romance with nuclear power has survived mass protests and Chernobyl. With eight new reactors announced this week, two on the site of a deadly 1977 protest, President Emmanuel Macron is banking on France remaining enamoured with atomic energy.",
      "src": "© Joel Robine, AFP",
      "lead": "Fuelled by the oil shock in 1973, France's romance with nuclear power has survived mass protests and Chernobyl. With eight new reactors announced this week, two on the site of a deadly 1977 protest, President Emmanuel Ma"
-    },
-    {
-     "dt": "2026-12-08T16:04:05+00:00",
-     "title": "French PM forces social security bill through parliament without vote",
-     "link": "https://www.france24.com/en/france/20261208-french-pm-forces-social-security-bill-through-parliament-without-vote",
-     "desc": "French Prime Minister Sébastien Lecornu on Tuesday forced a 2027 social security bill through parliament without a vote after weeks of discussions in a deadlocked lower house. National Rally leader Marine Le Pen, who has the ‌largest single party in parliament, has signalled she will support the move.",
-     "src": "© Benoit Tessier, Reuters",
-     "lead": "French Prime Minister Sébastien Lecornu on Tuesday forced a 2027 social security bill through parliament without a vote after weeks of discussions in a deadlocked lower house. National Rally leader Marine Le Pen, who has"
     }
    ]
   },
@@ -501,44 +501,44 @@
    "flag": "🇮🇹",
    "items": [
     {
-     "dt": "2026-12-10T20:01:59+01:00",
-     "title": "Meloni tells Conte to err is human, to misrepresent is typical of M5S",
-     "link": "https://www.ansa.it/english/news/politics/2026/12/10/meloni-tells-conte-to-err-is-human-to-misrepresent-is-typical-of-m5s_d800647a-f1d0-44ad-92f1-07e8b83abd6f.html",
-     "desc": "She also responds ex PM, who had pointed out her absence, 'I was with Mattarella'",
+     "dt": "2026-12-11T18:20:52+01:00",
+     "title": "Forza Italia to form an agreement with Radical Party says Tajani",
+     "link": "https://www.ansa.it/english/news/politics/2026/12/11/forza-italia-to-form-an-agreement-with-radical-party-says-tajani_bf95ff4b-cb5f-4a62-8441-6d1d5de2efbf.html",
+     "desc": "New political alliance with tiny group",
      "src": "ANSA English",
-     "lead": "Premier Giorgia Meloni on Thursday snapped back at criticism from former premier and lefist populist 5-Star Movement (M5S) leader Giuseppe Conte who accused her of losing her cool after M5S criticism linked to magia issues by saying that to err was human but to misrepresent was typical of the M5S."
+     "lead": "The centre-right post Berlusconi Forza Italia (FI) party is to form an agreement with the tiny and once-.glorious Radical Party, FI leader, Deputy Premier and Foreign Minister Antonio Tajani said Friday."
     },
     {
-     "dt": "2026-12-10T19:54:23+01:00",
-     "title": "Salvini gets Maradona shirt spurring row",
-     "link": "https://www.ansa.it/english/news/politics/2026/12/10/salvini-gets-maradona-shirt-spurring-row_e64d6a8d-938e-4e21-b29d-369430536d2f.html",
-     "desc": "Pols exploit sport for own benefit says Diego Jr",
+     "dt": "2026-12-11T16:08:43+01:00",
+     "title": "Lincean Academy criticises plan for illegal-building work amnesty",
+     "link": "https://www.ansa.it/english/news/politics/2026/12/11/lincean-academy-criticises-plan-for-illegal-building-work-amnesty_ec4804b3-a854-4c8b-9f67-cc1ea81f4aff.html",
+     "desc": "",
      "src": "ANSA English",
-     "lead": "Deputty Premier, Tranport Minister and right-wing League party leader Matteo Salvini got a replica of late GOAT Diego Maradona's iconic No. 10 Napoli shirt spurring a row involving Diego Jr who accused \"politicians of trying to exploit sport for their own benefit\"."
+     "lead": "Italy's prestigious Lincean Academy (Accademia dei Lincei) science institute on Friday criticised a planned amnesty on illegal building work that has been inserted into the government's 2027 budget bill."
     },
     {
-     "dt": "2026-12-10T19:40:33+01:00",
-     "title": "Life term upheld for former police commander in cop murder",
-     "link": "https://www.ansa.it/english/news/general_news/2026/12/10/life-term-upheld-for-former-police-commander-in-cop-murder_6d3824af-cd61-4148-bb30-c1c849609e2f.html",
-     "desc": "Man said shot that killed his ex girlfriend was accidental",
+     "dt": "2026-12-11T16:06:43+01:00",
+     "title": "Student stabs a schoolmate and injures a teacher",
+     "link": "https://www.ansa.it/english/news/general_news/2026/12/11/student-stabs-a-schoolmate-and-injures-a-teacher_a36fcefd-d886-41ea-aec6-29afd27e61d4.html",
+     "desc": "Boy seriously hurt, teacher had tried to stop attack in Marche",
      "src": "ANSA English",
-     "lead": "A life term was confirmed Thursday for a former police commander in the murder of a traffic cop and former colleague with whom he had had a romantic relationship. The Bologna Assize Court of Appeal upheld the life sentence for Giampiero Gualandi, the 65-year-old former commander of the Anzola local police force near the Emilian capital."
+     "lead": "A 15-year-old student on Friday stabbed a schoolmate as they left school near Urbino in Marche and also injured a teacher who tried to stop the attack, local sources said. As school ended for the day, the student attacked his classmate with a knife. The incident occurred in Urbania."
     },
     {
-     "dt": "2026-12-10T18:27:44+01:00",
-     "title": "Vatican shifts on cohabitation, 'the most common form of family'",
-     "link": "https://www.ansa.it/english/news/vatican/2026/12/10/vatican-shifts-on-cohabitation-the-most-common-form-of-family_f8d2a1e1-8105-4c89-8020-0ca7cfdc6852.html",
-     "desc": "Pathways for couples are being considered—and not just as preparation for marriage",
+     "dt": "2026-12-11T14:26:15+01:00",
+     "title": "Colosseum-Forums metro station voted most beautiful in world",
+     "link": "https://www.ansa.it/english/news/lifestyle/arts/2026/12/11/colosseum-forums-metro-station-voted-most-beautiful-in-world_409ce9c4-8092-4e1c-b3f9-d664132dcceb.html",
+     "desc": "'True underground museum' says Mayor Gualtieri",
      "src": "ANSA English",
-     "lead": "The Vatican has signaled a shift in its perspective on cohabitation, which it describes as \"the most common way in which a family is formed in many countries.\" It is no longer viewed merely as a \"rejection of marriage,\" but rather as something \"often motivated by economic convenience, and even more so by a desire to test the couple's compatibility in the pra…"
+     "lead": "Rome's new Colosseum-Forums metro stop, where travellers step down past major ancient Roman archaeological finds, has been voted the most beautiful underground station in the world. The atmospheric and already iconic stop on the new Metro C line earned the Prix Versailles 2026, the world's highest honour for passenger stations."
     },
     {
-     "dt": "2026-12-10T18:07:31+01:00",
-     "title": "Senate clash with M5S leads Meloni to cut reply short",
-     "link": "https://www.ansa.it/english/news/politics/2026/12/10/senate-clash-with-m5s-leads-meloni-to-cut-reply-short_285394c2-93ea-4470-a99b-9ff210b94574.html",
-     "desc": "PM slammed for comments on Scarpinato",
+     "dt": "2026-12-11T13:59:12+01:00",
+     "title": "'Bomba 100' joins list of high-explosive Naples fireworks",
+     "link": "https://www.ansa.it/english/news/general_news/2026/12/11/bomba-100-joins-list-of-high-explosive-naples-fireworks_84025fad-02db-42b0-8da1-31bcdcf6f3d3.html",
+     "desc": "Follows COVID Bomb, Cobra, Rambo, Kamikaze, Bin Laden Bomb, Maradona Bomb, Desert Storm",
      "src": "ANSA English",
-     "lead": "A verbal clash with the leftist populist 5-Star Movement (M5S) in the Senate spurred Premier Giorgia Meloni to cut short her reply to a debate on her platform for next week's EU summit on Thursday."
+     "lead": "The 'Bomba 100', a rudimentary explosive device with enough power to blow up a van, has joined the long list of illegal fireworks crafted in Naples for the most dangerous and sometimes deadly New Year's Eve celebrations in Italy."
     }
    ]
   },
@@ -548,44 +548,44 @@
    "flag": "🇨🇦",
    "items": [
     {
-     "dt": "2026-12-10T17:20:59-05:00",
-     "title": "Canadian Iman Vellani teased to reprise role of Ms. Marvel in Avengers: Doomsday",
-     "link": "https://www.cbc.ca/news/entertainment/iman-vellani-avengers-doomsday-9.7456463?cmp=rss",
-     "desc": "Iman Vellani will return as Ms. Marvel in Avengers: Doomsday, that is, if the back of her director's chair is to be believed. The Markham, Ont., native was teased to return to the Marvel Cinematic Universe at the end of a re-watch podcast on Wednesday.",
+     "dt": "2026-12-11T16:10:59-05:00",
+     "title": "Janet Jackson says Justin Timberlake was ‘treated very unfairly’ after 2004 Super Bowl",
+     "link": "https://www.cbc.ca/news/entertainment/janet-jackson-defends-justin-timberlake-apple-tv-documentary-9.7457655?cmp=rss",
+     "desc": "Twenty-two years after the infamous 2004 Super Bowl halftime show, Janet Jackson is defending Justin Timberlake during a brief appearance in a new docu-series called 'Timberlake'.",
      "src": "CBC Top",
-     "lead": "Iman Vellani will return as Ms. Marvel in Avengers: Doomsday — that is, if the back of her director's chair is to be believed. The Markham, Ont., native was teased to return to the Marvel Cinematic Universe on Thursday at the end of Countdown to Avengers: Doomsday Official Podcast , a podcast co-hosted by Vellani re-watching major Marvel films ahead of the r…"
+     "lead": "SPOILER ALERT: This story contains details from the first two episodes of Timberlake Twenty-two years after the infamous 2004 Super Bowl halftime show, Janet Jackson is defending Justin Timberlake in the new documentary series Timberlake ."
     },
     {
-     "dt": "2026-12-10T17:16:28-05:00",
-     "title": "Assembly of First Nations calls for national inquiry into surveillance of First Nations",
-     "link": "https://www.cbc.ca/news/indigenous/rcmp-first-nations-surveillance-resolution-9.7456375?cmp=rss",
-     "desc": "Assembly of First Nations chiefs adopted a resolution Thursday calling on the federal government to fund a First Nations-led national inquiry into policing and surveillance of First Nations, in response to a years-long CBC Indigenous investigation into Canada's Cold War-era \"Native extremism\" spying program.",
+     "dt": "2026-12-11T15:51:50-05:00",
+     "title": "Deadly shooting at Milwaukee mosque a 'targeted attack' on Muslim community, police say",
+     "link": "https://www.cbc.ca/news/world/milwaukee-islamic-dawah-center-shooting-9.7458142?cmp=rss",
+     "desc": "The shooting that killed one person at a Milwaukee mosque on Friday was a \"targeted attack\" on the Muslim community carried out by 19-year-old man, police said at a news conference.",
      "src": "CBC Top",
-     "lead": "Assembly of First Nations chiefs adopted a resolution Thursday urging the federal government to hold a First Nations-led national inquiry into policing and historic surveillance of First Nations."
+     "lead": "The shooting that killed one person at a Milwaukee mosque on Friday was a \"targeted attack\" on the Muslim community carried out by 19-year-old man, police said at a news conference. The shooter died from his injuries after being taken to the hospital, Milwaukee Police Chief Jeffrey Norman said."
     },
     {
-     "dt": "2026-12-10T17:10:13-05:00",
-     "title": "Teen saves baby's life just 2 days after learning CPR in school",
-     "link": "https://www.cbc.ca/radio/asithappens/teen-baby-cpr-9.7456467?cmp=rss",
-     "desc": "Just two days after completing the CPR portion of her First Aid training, 16-year-old Ariana Leonardis resuscitated a three-month-old baby on the streets of of Tuckerton, N.J.",
+     "dt": "2026-12-11T15:48:47-05:00",
+     "title": "Criminals used over $20K in Pokémon, trading cards to hold drug trafficking money, police in Ontario say",
+     "link": "https://www.cbc.ca/news/canada/toronto/guns-and-pokemon-cards-seized-in-province-wide-drug-bust-9.7457884?cmp=rss",
+     "desc": "Police east of Toronto say they've seized more than $20,000 worth of Pokémon and sports trading cards, along with guns and drugs, following a “massive, multi-jurisdictional” investigation targeting an organized crime network operating across Ontario.",
      "src": "CBC Top",
-     "lead": "When 16-year-old Ariana Leonardis learned how to perform CPR at school, she didn't think she'd be putting her new skills into practice so quickly. Just two days after completing the CPR portion of her First Aid training in October, the New Jersey teen was walking to a friend's house with her cousin when they heard a family crying out for help."
+     "lead": "Police east of Toronto say they've seized more than $20,000 worth of Pokémon and other sports trading cards, along with guns and drugs, following a “massive, multi-jurisdictional” investigation targeting an organized crime network operating across Ontario. Twenty-six people have been charged in the investigation, Durham Regional Police say."
     },
     {
-     "dt": "2026-12-10T17:10:00-05:00",
-     "title": "U.S. senators question Pentagon's posture against Canada",
-     "link": "https://www.cbc.ca/news/world/hegseth-trump-canada-defence-senate-hearing-9.7456266?cmp=rss",
-     "desc": "The Trump administration's ramped-up rhetoric about Canada's military drew sharp criticism on Thursday from both Republican and Democrat senators.",
+     "dt": "2026-12-11T13:00:13-05:00",
+     "title": "Rally crowd at Toronto's Rogers Centre awaits Modi's arrival as protesters, supporters face off outside",
+     "link": "https://www.cbc.ca/news/politics/livestory/india-prime-minister-narendra-modi-visit-canada-toronto-rally-live-updates-9.7456812?cmp=rss",
+     "desc": "",
      "src": "CBC Politics",
-     "lead": "The Trump administration's ramped-up rhetoric about Canada's military drew sharp criticism on Thursday from both Republican and Democratic senators. The lawmakers were commenting on a recent classified memo from Secretary of War Pete Hegseth that reportedly restricted U.S."
+     "lead": "Modi in Canada: The scene inside and outside Indian PM rally What’s driving the reset in relations between Canada and India Is India really a \"trusted partner\" to Canada? Sikh activist groups call on Ottawa to cancel trade deal with India Carney says he has meetings with Modi, Toronto rally 'more of a personal event' World Sikh Organization raises concerns o…"
     },
     {
-     "dt": "2026-12-10T13:13:57-05:00",
-     "title": "Carney says Modi's Toronto rally is a 'personal event' and it 'made sense' for him to skip it",
-     "link": "https://www.cbc.ca/news/politics/carney-modi-toronto-rally-9.7456081?cmp=rss",
-     "desc": "Prime Minister Mark Carney said Thursday it \"made sense\" for him to skip Indian Prime Minister Narendra Modi's rally planned for Friday in Toronto.",
+     "dt": "2026-12-11T12:14:27-05:00",
+     "title": "Defence minister appoints former Supreme Court justice to lead public inquiry into CFB Wainwright fire",
+     "link": "https://www.cbc.ca/news/politics/cfb-wainwright-public-inquiry-9.7457633?cmp=rss",
+     "desc": "A former Supreme Court justice has been selected to lead the military board inquiry into the tragic fire at the training range in Wainwright, Alta., that claimed the lives of five soldiers.",
      "src": "CBC Politics",
-     "lead": "Prime Minister Mark Carney said Thursday it \"made sense\" for him to skip Indian Prime Minister Narendra Modi's rally planned for Friday in Toronto. The prime minister told an Ottawa news conference that he and Modi have a full agenda of meetings ahead on finalizing a trade deal while the Indian leader visits Canada and the rally is a \"personal event\" for Ind…"
+     "lead": "A former Supreme Court justice has been selected to lead the military board inquiry into the tragic fire at the training range in Wainwright, Alta., that claimed the lives of five soldiers. Retired justice Sheilah L. Martin was appointed Friday as president of the board by Defence Minister David McGuinty."
     }
    ]
   },
@@ -595,44 +595,44 @@
    "flag": "🇧🇷",
    "items": [
     {
-     "dt": "2026-12-10T21:47:02+00:00",
-     "title": "Brazil’s Itaú Wins Key US Approval for Bank",
-     "link": "https://www.riotimesonline.com/brazil-itau-fdic-approval-us-bank/",
-     "desc": "Brazil’s Itaú Unibanco won FDIC approval on 10 December 2026 for a Miami bank. The Federal Reserve must still approve before Itaú Bank can open. The post Brazil’s Itaú Wins Key US Approval for Bank appeared first on The Rio Times .",
+     "dt": "2026-12-11T22:46:39+00:00",
+     "title": "Bolivia Holds Brazilian Wanted for Murder",
+     "link": "https://www.riotimesonline.com/bolivia-holds-brazilian-wanted-for-murder/",
+     "desc": "Tiago da Cunha Klengues, described as a regional leader of Brazil’s Bala na Cara gang, was arrested in Cochabamba on 10 December 2026. The post Bolivia Holds Brazilian Wanted for Murder appeared first on The Rio Times .",
      "src": "Rio Times",
-     "lead": "Neither Itaú nor the Federal Reserve has given a date for the last approval, though the Fed already oversees Itaú’s Miami unit. Itaú Unibanco, the São Paulo banking group, has won approval from the Federal Deposit Insurance Corporation (FDIC), the US agency that insures bank deposits, for a new bank in Miami."
+     "lead": "Brazilian police say a man twice convicted of murder was found in Bolivia after more than a year on the run. Brazilian police say the transfer process has begun. Bolivian and Brazilian police arrested a Brazilian man described as a gang leader in the central Bolivian city of Cochabamba on Thursday 10 December 2026, in a joint operation, the Rio Grande do Sul…"
     },
     {
-     "dt": "2026-12-10T21:45:03+00:00",
-     "title": "Court Eyes March 4 for Le Pen’s Final Appeal",
-     "link": "https://www.riotimesonline.com/court-eyes-march-4-le-pen-final-appeal-hearing/",
-     "desc": "France's highest criminal court expects to hear Marine Le Pen's final appeal on March 4, weeks before the April presidential vote, if no legal challenge delays it. The post Court Eyes March 4 for Le Pen’s Final Appeal appeared first on The Rio Times .",
+     "dt": "2026-12-11T18:11:44+00:00",
+     "title": "Bolivia Police Say Two Blockades Have Paused",
+     "link": "https://www.riotimesonline.com/bolivia-police-say-two-blockades-have-paused/",
+     "desc": "Police say protesters at Cuatro Cañadas and Villa Paraíso suspended road blockades, while Yapacaní stayed among the active points. The post Bolivia Police Say Two Blockades Have Paused appeared first on The Rio Times .",
      "src": "Rio Times",
-     "lead": "A court date is not a verdict, but it shows how close the answer will sit to election day. France’s highest appeals court has put the end of Marine Le Pen’s legal fight on the calendar, and it lands weeks before the presidential vote. On Thursday, 10 December, the Cour de cassation said it expects to hear her appeal on 4 March 2027, starting at 3 a.m."
+     "lead": "Part of the roadblock wave around Santa Cruz is easing. The diesel decree behind it has not changed. Two Bolivian towns that had been blocking roads near the eastern city of Santa Cruz decided on Friday 11 December 2026 to suspend their protests, the regional police said."
     },
     {
-     "dt": "2026-12-10T21:35:51+00:00",
-     "title": "Nigeria’s Central Bank Sees a Better 2027",
-     "link": "https://www.riotimesonline.com/nigeria-central-bank-senate-briefing-2027-outlook-remittances/",
-     "desc": "Nigeria’s central bank governor calls the 2027 outlook positive and targets US$1.5 billion in monthly remittances by June, as senators press for cheaper loans. The post Nigeria’s Central Bank Sees a Better 2027 appeared first on The Rio Times .",
+     "dt": "2026-12-11T18:11:30+00:00",
+     "title": "Bolivia’s Judiciary Council Chief Arrested",
+     "link": "https://www.riotimesonline.com/bolivia-judiciary-council-chief-arrested/",
+     "desc": "Carlos Spencer Arancibia, who oversees Bolivia's judges, was detained at Santa Cruz airport on his former wife's complaint, which prosecutors are investigating. The post Bolivia’s Judiciary Council Chief Arrested appeared first on The Rio Times .",
      "src": "Rio Times",
-     "lead": "Governor Olayemi Cardoso promised more dollars from Nigerians abroad and a calmer 2027. Senators asked the harder question: when will cheaper loans follow? Nigeria’s central bank went to the Senate on Thursday with good news to sell, and senators asked when ordinary borrowers will see any of it."
+     "lead": "Bolivia’s chief overseer of judges was detained at an airport on an abuse complaint. The accusation is unproven, and his side of the story is not yet public. Bolivian police arrested Carlos Spencer Arancibia, president of the country’s Judiciary Council, on Friday 11 December 2026 as he landed at Viru Viru International Airport in Santa Cruz."
     },
     {
-     "dt": "2026-12-10T21:29:28+00:00",
-     "title": "Brazil Court Certifies Lula for Fourth Term",
-     "link": "https://www.riotimesonline.com/brazil-court-certifies-lula-fourth-term/",
-     "desc": "Brazil’s electoral court certified President Lula and Vice President Alckmin on 10 December 2026, but a challenge to the ticket by Novo is still open. The post Brazil Court Certifies Lula for Fourth Term appeared first on The Rio Times .",
+     "dt": "2026-12-11T18:10:39+00:00",
+     "title": "Landslide Buries Ecuador Gold Mining Camp",
+     "link": "https://www.riotimesonline.com/ecuador-paquisha-mining-camp-landslide-2026/",
+     "desc": "Paquisha's mayor gives a latest official balance of two dead and five injured after a landslide hit a gold-mining camp, while a mining leader claims five dead. The post Landslide Buries Ecuador Gold Mining Camp appeared first on The Rio Times .",
      "src": "Rio Times",
-     "lead": "The certificate settles who governs Brazil from January, but Lula’s own confession, pending lawsuits and a sharp market sell-off frame the fourth term. Brazil’s Superior Electoral Court (TSE), the country’s top election authority, certified President Luiz Inácio Lula da Silva and Vice President Geraldo Alckmin for a new term on Thursday 10 December 2026 in B…"
+     "lead": "Officials and a mining leader give different tolls for a landslide in a remote mining zone near the Peruvian border, and no formal finding on the cause exists yet. A landslide buried part of a gold-mining camp near Paquisha, a small mining town in south-east Ecuador, early on Friday 11 December 2026."
     },
     {
-     "dt": "2026-12-08T19:26:30+00:00",
-     "title": "Google Ran Illegal Adds During Brazil’s 2026 Election, Study Reveals",
-     "link": "https://www.brasildefato.com.br/2026/12/08/google-ran-illegal-adds-during-brazils-2026-election-study-reveals/",
-     "desc": "A study by Rio de Janeiro Federal University’s NetLab shows that Google repeatedly broke Brazil’s electoral laws during the 2026 election season by running paid ads for candidates on its platforms. The study, which was first reported on by Folha de S. Paulo, shows that some of the ads ran on election day itself, when […] Source",
-     "src": "Brasil de Fato",
-     "lead": "Todos os conteúdos de produção exclusiva e de autoria editorial do Brasil de Fato podem ser reproduzidos, desde que não sejam alterados e que se deem os devidos créditos. A study by Rio de Janeiro Federal University’s NetLab shows that Google repeatedly broke Brazil’s electoral laws during the 2026 election season by running paid ads for candidates on its pl…"
+     "dt": "2026-12-11T18:10:33+00:00",
+     "title": "Argentina Deputies Meet Dec 16 on Primaries",
+     "link": "https://www.riotimesonline.com/argentina-deputies-special-session-primaries-dec-16/",
+     "desc": "Deputies in Argentina's lower house meet on 16 December to vote on suspending the 2027 party primaries, a Falklands sovereignty law and a biofuels reform. The post Argentina Deputies Meet Dec 16 on Primaries appeared first on The Rio Times .",
+     "src": "Rio Times",
+     "lead": "Argentina's lower house meets on 16 December to decide whether next year's party primaries are suspended, alongside a Falklands law and a biofuels reform. Argentina’s Chamber of Deputies, the lower house of Congress, will meet in special session at noon on Wednesday 16 December 2026 to take up a bill that suspends party primaries for next year’s election."
     }
    ]
   },
@@ -642,44 +642,44 @@
    "flag": "🇷🇺",
    "items": [
     {
-     "dt": "2026-12-11T01:27:01+03:00",
-     "title": "Number of people injured in Ukraine's attack on residential building in Bryansk up to five",
-     "link": "https://tass.com/politics/2233333",
-     "desc": "According to preliminary data, about 70 apartments were damaged as a result of the drone strike on the residential building",
+     "dt": "2026-12-12T01:33:01+03:00",
+     "title": "Europe offers no peace initiatives on Ukraine, Russian envoy says",
+     "link": "https://tass.com/politics/2233973",
+     "desc": "Russian Ambassador to Germany Sergey Nechayev also added that European countries continue to issue demands and ultimatums to Russia",
      "src": "TASS English",
-     "lead": "BRYANSK, December 11. /TASS/. The number of people injured in an attack by the Ukrainian army on a 16-story residential building in the center of Bryansk in western Russia has risen to five, Bryansk Region Governor Yegor Kovalchuk said."
+     "lead": "BERLIN, December 12. /TASS/. Europe has yet to propose any initiative to resolve the conflict in Ukraine, Russian Ambassador to Germany Sergey Nechayev told the Apolut news portal. \"We still do not understand what the Europeans want,\" Nechayev said. On the one hand, European countries are increasing their spending on military aid to Kiev."
     },
     {
-     "dt": "2026-12-11T01:15:00+03:00",
-     "title": "Von der Leyen rules out third term as European Commission chief",
-     "link": "https://tass.com/world/2233331",
-     "desc": "Under current practice, the EC head is appointed through closed-door negotiations among EU leaders for a maximum of two five-year terms",
+     "dt": "2026-12-12T01:06:38+03:00",
+     "title": "Presidential envoy stresses importance of continued Russia-US dialogue for global security",
+     "link": "https://tass.com/politics/2233969",
+     "desc": "Kirill Dmitriev was commenting on a post by US President Donald Trump, who said that he and Russian President Vladimir Putin had agreed on a ceasefire in Ukraine from December 31, 2026, to January 2, 2027, and from January 6 to 8, 2027",
      "src": "TASS English",
-     "lead": "BRUSSELS, December 11. /TASS/. Ursula von der Leyen has confirmed that she will not seek a third term as President of the European Commission (EC). Von der Leyen gave a negative answer to the question in an interview with Politico. \"It is time to move on,\" she added."
+     "lead": "MOSCOW, December 12. /TASS/. Russian Direct Investment Fund (RDIF) CEO and Russian President’s Special Envoy for Investment and Economic Cooperation with Foreign Countries Kirill Dmitriev stressed the importance of continued dialogue between Moscow and Washington for global security."
     },
     {
-     "dt": "2026-12-11T00:40:01+03:00",
-     "title": "This year has shown how quickly oil market can shift into deficit — Novak",
-     "link": "https://tass.com/politics/2233321",
-     "desc": "Russian Deputy Prime Minister Alexander Novak emphasized that the existence of a coordination mechanism makes it possible to limit the duration of such imbalances and reduce the risks of them intensifying further",
+     "dt": "2026-12-12T00:57:52+03:00",
+     "title": "Russian presidential envoy hails proposed holiday ceasefire, prisoner swap",
+     "link": "https://tass.com/politics/2233967",
+     "desc": "Kirill Dmitriev described the proposed Christmas and New Year ceasefire and a large-scale prisoner exchange between Russia and Ukraine as \"major humanitarian breakthroughs\"",
      "src": "TASS English",
-     "lead": "MOSCOW, December 11. /TASS/. This year’s events in the Middle East have shown that the oil market can very quickly shift into a deficit, and that coordinated action by countries can help limit the duration of such an imbalance, Russian Deputy Prime Minister Alexander Novak wrote in a column for TASS marking the 10th anniversary of OPEC+."
+     "lead": "MOSCOW, December 12. /TASS/. Russian Direct Investment Fund (RDIF) CEO and Russian President’s Special Envoy for Investment and Economic Cooperation with Foreign Countries Kirill Dmitriev described the proposed Christmas and New Year ceasefire and a large-scale prisoner exchange between Russia and Ukraine as \"major humanitarian breakthroughs.\" \"Major humanit…"
     },
     {
-     "dt": "2026-12-10T16:40:08+00:00",
-     "title": "Putin Doubles Down on Ukraine War Demands in Annual Press Conference",
-     "link": "https://www.themoscowtimes.com/2026/12/10/putin-doubles-down-on-ukraine-war-demands-in-annual-press-conference-a812500",
-     "desc": "Few of the Russian president’s answers to questions this year offered fresh insight into his thinking on the conflict and larger issues facing the country.",
+     "dt": "2026-12-11T17:53:04+00:00",
+     "title": "Trump Says Putin Has Agreed to a Holiday Ceasefire",
+     "link": "https://www.themoscowtimes.com/2026/12/11/trump-says-putin-has-agreed-to-a-holiday-ceasefire-a812512",
+     "desc": "Trump said he and Putin also finalized a prisoner exchange that was agreed to during previous negotiations.",
      "src": "Moscow Times",
-     "lead": "Few of the Russian president’s answers to questions this year offered fresh insight into his thinking on the conflict and larger issues facing the country."
+     "lead": "Trump said he and Putin also finalized a prisoner exchange that was agreed to during previous negotiations."
     },
     {
-     "dt": "2026-12-10T15:08:00+00:00",
-     "title": "Ukrainian Missile Strike Kills 2 in Oryol Region",
-     "link": "https://www.themoscowtimes.com/2026/12/10/ukrainian-missile-strike-kills-2-in-oryol-region-a812499",
-     "desc": "Independent media reported that the target of the attack was a semiconductor plant said to produce electronic components for Russian defense companies.",
+     "dt": "2026-12-11T16:51:59+00:00",
+     "title": "Russians Face Residency Hurdles in Armenia After Launch of New Migration Portal",
+     "link": "https://www.themoscowtimes.com/2026/12/11/russians-face-residency-hurdles-in-armenia-after-launch-of-new-migration-portal-a812510",
+     "desc": "Armenia, along with Georgia and Kazakhstan, has been a major destination for Russians who left the country after Moscow launched its full-scale invasion of Ukraine in 2022.",
      "src": "Moscow Times",
-     "lead": "Independent media reported that the target of the attack was a semiconductor plant said to produce electronic components for Russian defense companies."
+     "lead": "Armenia, along with Georgia and Kazakhstan, has been a major destination for Russians who left the country after Moscow launched its full-scale invasion of Ukraine in 2022."
     }
    ]
   },
@@ -689,44 +689,44 @@
    "flag": "🇰🇷",
    "items": [
     {
-     "dt": "2026-12-11T07:16:13+09:00",
-     "title": "(EDITORIAL from Korea JoongAng Daily on Dec. 11)",
-     "link": "https://en.yna.co.kr/view/AEN20261211001000315",
-     "desc": "Thursday's confirmation hearing for Interior and Safety Minister nominee Han Jun...",
+     "dt": "2026-12-12T02:16:45+09:00",
+     "title": "USTR accuses S. Korean auto firms of 'laundering' Chinese inputs in defense of targeted tariffs",
+     "link": "https://en.yna.co.kr/view/AEN20261212000200315",
+     "desc": "WASHINGTON, Dec. 11 (Yonhap) -- U.S. Trade Representative (USTR) Jamieson Greer ...",
      "src": "Yonhap English",
-     "lead": "This will let Google show Yonhap news articles that match or are related to your search Han fails the test of integrity The Interior Ministry nominee faced mounting criticism over disputed credentials, ethical allegations and gaps in policy knowledge."
+     "lead": "This will let Google show Yonhap news articles that match or are related to your search WASHINGTON, Dec. 11 (Yonhap) -- U.S. Trade Representative (USTR) Jamieson Greer has accused South Korea and other U.S."
     },
     {
-     "dt": "2026-12-11T07:16:05+09:00",
-     "title": "(EDITORIAL from The Korea Times on Dec. 11)",
-     "link": "https://en.yna.co.kr/view/AEN20261211000900315",
-     "desc": "The ruling Democratic Party of Korea (DPK)-led campaign to impeach Supreme Court...",
-     "src": "Yonhap English",
-     "lead": "This will let Google show Yonhap news articles that match or are related to your search Judicial independence under attack Impeachment motion denies separation of powers, endangers democracy The ruling Democratic Party of Korea (DPK)-led campaign to impeach Supreme Court Chief Justice Jo Hee-de is the worst form of tyranny of the majority."
-    },
-    {
-     "dt": "2026-12-11T07:15:56+09:00",
-     "title": "(EDITORIAL from The Korea Herald on Dec. 11)",
-     "link": "https://en.yna.co.kr/view/AEN20261211000800315",
-     "desc": "Mercedes-Benz and its German union have reached an extraordinary agreement aimed...",
-     "src": "Yonhap English",
-     "lead": "This will let Google show Yonhap news articles that match or are related to your search A German lesson Mercedes-Benz union makes concessions to save jobs; Korea must rethink rigid rules Mercedes-Benz and its German union have reached an extraordinary agreement aimed at restoring the automaker's global competitiveness and safeguarding jobs."
-    },
-    {
-     "dt": "2026-12-11T05:30:00+08:00",
-     "title": "[Robert J. Fouser] Three questions for 2027",
-     "link": "https://www.koreaherald.com/article/10965970",
-     "desc": "As 2026 draws to a close, thoughts naturally turn to what 2027 might have in store. The new year marks the beginning of the late 2020s, a decade of rapid change and frustrating stagnation that has left many questions unanswered. Perhaps 2027 will offer some clarity about what the rest of the decade and the early 2030s may look like. The first, and perhaps most pressing, question is the direction of artificial intelligence. Debates about AI took center stage in 2026 as the technology permeated ne",
+     "dt": "2026-12-11T22:04:01+08:00",
+     "title": "Iran declares fresh public holiday to save energy",
+     "link": "https://www.koreaherald.com/article/10967290",
+     "desc": "Iran said that Saturday, the first day of the working week, will be a public holiday, extending a shutdown aimed at curbing a flu outbreak and saving fuel as war exacerbates shortages. Iran had already declared a nationwide public holiday on Wednesday in an effort to save resources, closing government offices and public institutions for the day. \"Today we approved the decision to declare Saturday a public holiday, as Wednesday already was, in order to curb fuel consumption and slow the spread of",
      "src": "Korea Herald",
-     "lead": "As 2026 draws to a close, thoughts naturally turn to what 2027 might have in store. The new year marks the beginning of the late 2020s, a decade of rapid change and frustrating stagnation that has left many questions una"
+     "lead": "Iran said that Saturday, the first day of the working week, will be a public holiday, extending a shutdown aimed at curbing a flu outbreak and saving fuel as war exacerbates shortages. Iran had already declared a nationw"
     },
     {
-     "dt": "2026-12-10T22:18:38+08:00",
-     "title": "Who is Jo Hee-de, Korea’s first-ever impeached chief justice?",
-     "link": "https://www.koreaherald.com/article/10966151",
-     "desc": "Before becoming the central figure in an unprecedented constitutional clash, Chief Justice Jo Hee-de, 68 years old, spent nearly four decades building a reputation as a man of principle. Born in Gyeongju, North Gyeongsang Province, Jo graduated from Seoul National University’s College of Law and passed the bar in 1981. Appointed to the bench in 1986, he served across district and high courts and had long steered clear of partisan politics before becoming chief justice. Jo initially joined the Su",
+     "dt": "2026-12-11T21:56:24+08:00",
+     "title": "Japan sets $410 billion defense plan as US presses allies for more",
+     "link": "https://www.koreaherald.com/article/10967289",
+     "desc": "​Japan on Friday said it will spend 66.3 trillion yen ($410 billion) on its military over the next five years, up 54% ‌from the previous plan but short of the 3.5 percent of GDP that Washington has asked its allies to spend on defence. The figure follows weeks of wrangling between defence officials seeking ‌more funds to counter China's growing military might and the finance ministry trying to rein in spending in the world's most heavily indebted advanced economy. The defense plan would mean ave",
      "src": "Korea Herald",
-     "lead": "Before becoming the central figure in an unprecedented constitutional clash, Chief Justice Jo Hee-de, 68 years old, spent nearly four decades building a reputation as a man of principle. Born in Gyeongju, North Gyeongsan"
+     "lead": "​Japan on Friday said it will spend 66.3 trillion yen ($410 billion) on its military over the next five years, up 54% ‌from the previous plan but short of the 3.5 percent of GDP that Washington has asked its allies to sp"
+    },
+    {
+     "dt": "2026-12-11T21:23:23+08:00",
+     "title": "More than a dozen killed in Russian strikes on Ukraine overnight and into Friday",
+     "link": "https://www.koreaherald.com/article/10967277",
+     "desc": "A Russian attack on Ukraine’s Kyiv region on Friday morning killed two people and wounded seven, hours after Moscow’s forces hammered the area with 16 ballistic missiles in a day-and-night onslaught, officials said. Meanwhile, Ukraine’s Prosecutor General’s Office said that a car explosion in downtown Kyiv on Friday was an act of terrorism, and an investigation was underway. Four people were killed in the blast that set two cars ablaze, the city administration said on Telegram. Officials did not",
+     "src": "Korea Herald",
+     "lead": "A Russian attack on Ukraine’s Kyiv region on Friday morning killed two people and wounded seven, hours after Moscow’s forces hammered the area with 16 ballistic missiles in a day-and-night onslaught, officials said. Mean"
+    },
+    {
+     "dt": "2026-12-11T18:00:01+09:00",
+     "title": "Seoul cuts fuel price caps as oil prices ease",
+     "link": "https://en.yna.co.kr/view/AEN20261211005700320",
+     "desc": "SEOUL, Dec. 11 (Yonhap) -- South Korea lowered its price caps on gasoline, diese...",
+     "src": "Yonhap English",
+     "lead": "This will let Google show Yonhap news articles that match or are related to your search SEOUL, Dec. 11 (Yonhap) -- South Korea lowered its price caps on gasoline, diesel and kerosene by 60 won (US$0.05) per liter Friday, citing falling global oil prices despite continued tensions in the Middle East, the industry ministry said."
     }
    ]
   },
@@ -736,44 +736,44 @@
    "flag": "🇦🇺",
    "items": [
     {
-     "dt": "2026-12-10T22:47:24+00:00",
-     "title": "Nadal denies saying Djokovic will not reach 25 grand slam titles",
-     "link": "https://www.abc.net.au/news/2026-12-11/nadal-denies-saying-djokovic-will-not-reach-25-grand-slam-titles/107487758",
-     "desc": "A magazine article sparks controversy between two members of tennis' Big Four, with Rafael Nadal forced to deny he told a reporter Novak Djokovic would not reach 25 grand slam titles.",
+     "dt": "2026-12-11T22:56:01+00:00",
+     "title": "Live: Heavyweight icons face off in long-awaited boxing showdown",
+     "link": "https://www.abc.net.au/news/2026-12-12/anthony-joshua-tyson-fury-boxing-fight-live-blog/107491448",
+     "desc": "Anthony Joshua and Tyson Fury are finally set to step in the ring together after years circling each other. Follow live.",
      "src": "ABC Australia",
-     "lead": "Rafael Nadal says he would never disrespect Novak Djokovic, denying that he told a magazine the Serbian great would not win 25 grand slam titles. Nadal was quoted in Country Life, but he said he was misrepresented."
+     "lead": "Anthony Joshua and Tyson Fury are finally set to step in the ring together after years circling each other. They are expected to make their way to the ring in Cardiff, Wales about 12:30pm AEDT after a lengthy undercard."
     },
     {
-     "dt": "2026-12-10T22:43:49+00:00",
-     "title": "The 'missing link' that led to 400pc hikes in home insurance premiums",
-     "link": "https://www.abc.net.au/news/2026-12-11/insurance-charleville-flood-mapping-suncorp-premiums/107484586",
-     "desc": "Suncorp has pledged to lower home insurance premiums by $1,500 in one western Queensland town in a partnership with the local council and state government.",
+     "dt": "2026-12-11T22:38:39+00:00",
+     "title": "Ex-nun says she left cult-like monastery with no bank account or support",
+     "link": "https://www.abc.net.au/news/2026-12-12/ex-carmelite-nuns-call-for-support-for-cult-leavers-inquiry/107134076",
+     "desc": "Former nun Mary Hughes says there needs to be more financial and psychological support for those who leave cults to help them integrate back into the world.",
      "src": "ABC Australia",
-     "lead": "Suncorp has committed to lowering insurance premiums by $1,500 for some residents in Charleville after council updated its flood mapping. South-west Queensland residents have reported insurance increases of more than 400 per cent over the past few years, despite not making any claims."
+     "lead": "Former nun Mary Hughes shared her experience at a monastery with a Victorian parliamentary inquiry into cults last year. She and other former nuns say there needs to be more financial and psychological support for those who leave cults. The Victorian government has six months to respond to the inquiry's findings, which were handed down in July."
     },
     {
-     "dt": "2026-12-10T22:28:28+00:00",
-     "title": "Drink-driving lawyer banned from practising after fatal hit-run",
-     "link": "https://www.abc.net.au/news/2026-12-11/sa-lawyer-lauren-willgoose-struck-off-practitioners-roll/107483182",
-     "desc": "An Adelaide lawyer who drank more than a litre of red wine before running down a pedestrian and driving home has been struck off the roll of practitioners.",
+     "dt": "2026-12-11T22:32:29+00:00",
+     "title": "Two rafters rescued from Mersey River in Tasmania's north",
+     "link": "https://www.abc.net.au/news/2026-12-12/two-rafters-rescued-from-mersey-river-mole-creek-tasmania/107492334",
+     "desc": "The two rafters, a man and a woman from Austria, have been winched to safety by a rescue helicopter.",
      "src": "ABC Australia",
-     "lead": "An Adelaide lawyer has been struck off the roll of legal practitioners. Lauren Willgoose drank more than a litre of red wine at a hotel before crashing into a pedestrian on her way home, and did not report her involvement to police until the next day. Willgoose will be eligible to apply for parole in March 2029."
+     "lead": "Two rafters, both tourists from Austria, have been rescued after one flipped over on a section of rapids yesterday. The pair was rescued from the Alum Cliffs area near Mole Creek in Tasmania's north after they activated a personal locator beacon (PLB). Police say the incident highlights the importance of carrying a PLB."
     },
     {
-     "dt": "2026-12-10T21:59:33+00:00",
-     "title": "Alleged stair-pushing assault on police officers condemned",
-     "link": "https://www.abc.net.au/news/2026-12-11/police-assault-fitzroy-crossing-condemned/107485888",
-     "desc": "A Fitzroy Crossing community leader says the alleged assault against two police officers does not reflect the values of the community.",
+     "dt": "2026-12-11T21:54:41+00:00",
+     "title": "Seven years after Black Summer, a main street emerges from the ashes",
+     "link": "https://www.abc.net.au/news/2026-12-12/cobargo-town-black-summer-bushfires-rebuild/107408328",
+     "desc": "The events of December 2019 left the town of Cobargo a smouldering shell, but a community rebuilding effort has given rise to a \"new era\" for the historic village.",
      "src": "ABC Australia",
-     "lead": "A community leader in Western Australia's remote north has condemned an alleged assault against police. Police say a 34-year-old man pushed two officers down patio stairs in Fitzroy Crossing, leaving one with a concussion and stomping on the other's head. The man remains in custody and is set to reappear in the Broome Magistrates Court in January."
+     "lead": "John Walters can still recall the eerie feeling of isolation when fire engulfed his small town on the NSW Far South Coast during the Black Summer of 2019–20. \"It was like, I think [what] an astronaut would feel like going round the dark side of the moon when they lose all comms,\" Mr Walters said."
     },
     {
-     "dt": "2026-12-10T21:51:17+00:00",
-     "title": "Breaking: Don McLean, American Pie singer, dies aged 81",
-     "link": "https://www.abc.net.au/news/2026-12-11/don-mclean-american-pie-singer-dead-at-81/107487700",
-     "desc": "Don McLean has died of a heart attack in a Palm Springs hospital, a representative has announced.",
+     "dt": "2026-12-11T21:50:17+00:00",
+     "title": "Two dead, including suspected attacker, after shooting at US Islamic centre",
+     "link": "https://www.abc.net.au/news/2026-12-12/two-dead-suspected-attacker-islamic-dawa-center-milwaukee-us/107492316",
+     "desc": "Milwaukee police said the shooter was wearing ballistic armour with a swastika on it.",
      "src": "ABC Australia",
-     "lead": "Don McLean, the singer who wrote American Pie, has died aged 81. McLean died from cardiac arrest brought on by complications of heart disease, his manager said. The singer-songwriter's 1971 hit song became a nostalgic anthem for generations. Don McLean, the American singer-songwriter who penned American Pie, has died aged 81."
+     "lead": "Two people are dead, including the suspected attacker, after a shooting at an Islamic centre in Milwaukee in the US. A third person was injured, a law enforcement official said. Police said the shooter was wearing ballistic armour with a swastika on it."
     }
    ]
   },
@@ -783,44 +783,44 @@
    "flag": "🇪🇸",
    "items": [
     {
-     "dt": "2026-12-10T20:41:48+00:00",
-     "title": "Eisenkot ousts Netanyahu to become Israel’s new prime minister",
-     "link": "https://english.elpais.com/international/2026-12-10/eisenkot-ousts-netanyahu-to-become-israels-new-prime-minister.html",
-     "desc": "The former military chief secures parliamentary backing and will govern with a minority administration",
+     "dt": "2026-12-11T17:02:58+00:00",
+     "title": "US pressures Cuba’s leaders to accept exile or risk an invasion",
+     "link": "https://english.elpais.com/international/2026-12-11/us-pressures-cubas-leaders-to-accept-exile-or-risk-an-invasion.html",
+     "desc": "According to ‘The New York Times,’ the Castro leadership refuses to relinquish power despite an offer of exile in Turkey — the same offer that Washington made to Nicolás Maduro",
      "src": "El País English",
-     "lead": "The former military chief secures parliamentary backing and will govern with a minority administration Gadi Eisenkot is now Israel’s new prime minister. The former chief of staff secured parliamentary approval on Thursday in a contentious confidence vote, winning 58 votes in favor, 50 against, and 11 abstentions."
+     "lead": "According to ‘The New York Times,’ the Castro leadership refuses to relinquish power despite an offer of exile in Turkey — the same offer that Washington made to Nicolás Maduro Amid Washington’s tightest economic blockade of Havana and a sharp escalation of sanctions and pressure, the Donald Trump administration has issued an ultimatum to the Castro leadersh…"
     },
     {
-     "dt": "2026-12-10T20:17:26+00:00",
-     "title": "Mexico’s Zapatistas take their struggle to the stage: ‘They speak from a world that seems impossible, but they’re building it’",
-     "link": "https://english.elpais.com/international/2026-12-10/mexicos-zapatistas-take-their-struggle-to-the-stage-they-speak-from-a-world-that-seems-impossible-but-theyre-building-it.html",
-     "desc": "The movement denounces encroachment on its communities’ territories and calls for resistance during one of the few public events on its nationwide tour in support of families searching for the disappeared",
+     "dt": "2026-12-11T16:05:15+00:00",
+     "title": "Journey to the heart of sound: How the world’s best loudspeaker is made in southern England",
+     "link": "https://english.elpais.com/eps/2026-12-11/journey-to-the-heart-of-sound-how-the-worlds-best-loudspeaker-is-made-in-southern-england.html",
+     "desc": "Bowers & Wilkins’ patents have long been considered the gold standard in audio. The company produces coveted items for engineers, music producers and audiophiles. EL PAÍS visited their factory",
      "src": "El País English",
-     "lead": "The movement denounces encroachment on its communities’ territories and calls for resistance during one of the few public events on its nationwide tour in support of families searching for the disappeared Nothing currently playing on any theater stage resembles the performance put on by 240 Zapatistas on Wednesday in Mexico City."
+     "lead": "Bowers & Wilkins’ patents have long been considered the gold standard in audio. The company produces coveted items for engineers, music producers and audiophiles. EL PAÍS visited their factory Miss Knight died and history changed. A wealthy Englishwoman and opera lover, she passed away in 1966, in the town of Worthing, about 50 miles from London."
     },
     {
-     "dt": "2026-12-10T20:15:11+00:00",
-     "title": "Mosquitoes prefer beer drinkers and people who share their bed",
-     "link": "https://english.elpais.com/health/2026-12-10/mosquitoes-prefer-beer-drinkers-and-people-who-share-their-bed.html",
-     "desc": "A study of more than 400 music festivalgoers found that people wearing sunscreen attracted fewer of the insects",
+     "dt": "2026-12-11T15:29:46+00:00",
+     "title": "How Baby Julieta received the smallest lungs in the world",
+     "link": "https://english.elpais.com/science-tech/2026-12-11/how-baby-julieta-received-the-smallest-lungs-in-the-world.html",
+     "desc": "La Paz Hospital in Madrid has managed the feat of successfully transferring the lungs of a three-day old baby to a six-month-old one. The chief surgeon calls it ‘practically unexplored’ territory in the world of transplants",
      "src": "El País English",
-     "lead": "A study of more than 400 music festivalgoers found that people wearing sunscreen attracted fewer of the insects “Mosquitoes have a taste for the hedonists among us.” That is the conclusion of the authors of a newly published experiment involving hundreds of attendees at music festivals in the Netherlands."
+     "lead": "La Paz Hospital in Madrid has managed the feat of successfully transferring the lungs of a three-day old baby to a six-month-old one. The chief surgeon calls it ‘practically unexplored’ territory in the world of transplants Julieta is 11 months old and she breathes on her own."
     },
     {
-     "dt": "2026-12-10T20:04:37+00:00",
-     "title": "Inequality remains deeply entrenched in Hollywood: Women watch TV, but they neither create it nor star in it",
-     "link": "https://english.elpais.com/culture/2026-12-10/inequality-remains-deeply-entrenched-in-hollywood-women-watch-tv-but-they-neither-create-it-nor-star-in-it.html",
-     "desc": "A report finds that a diverse cast tends to result in ‘higher ratings” and that representative storylines generate more social-media engagement. Most television creators, however, are still white men",
+     "dt": "2026-12-11T13:44:00+00:00",
+     "title": "Justin Timberlake starts telling his side of the story: From why he split with Britney Spears to his take on the Janet Jackson Super Bowl scandal",
+     "link": "https://english.elpais.com/people/2026-12-11/justin-timberlake-starts-telling-his-side-of-the-story-from-why-he-split-with-britney-spears-to-his-take-on-the-janet-jackson-super-bowl-scandal.html",
+     "desc": "The singer is the subject of a documentary that retraces his life, his rise to fame with *NSYNC and his solo career. In Timberlake’s telling, controversies from his past continue to shape his present",
      "src": "El País English",
-     "lead": "A report finds that a diverse cast tends to result in ‘higher ratings” and that representative storylines generate more social-media engagement. Most television creators, however, are still white men Hollywood continues to be a place where the whole world looks for itself and sees itself reflected, but it does not always reflect the world."
+     "lead": "The singer is the subject of a documentary that retraces his life, his rise to fame with *NSYNC and his solo career. In Timberlake’s telling, controversies from his past continue to shape his present Justin Timberlake, 45, wants to tell his side of the story, the one he believes is still being shaped by two events that took place decades ago: his breakup wit…"
     },
     {
-     "dt": "2026-12-10T18:20:42+00:00",
-     "title": "Why does slave labor still exist in Brazil?: ‘I started working at the age of eight. I was never paid a cent’",
-     "link": "https://english.elpais.com/international/2026-12-10/why-does-slave-labor-still-exist-in-brazil-i-started-working-at-the-age-of-eight-i-was-never-paid-a-cent.html",
-     "desc": "Between 25,000 and 40,000 people are enslaved in the country each year, most of them in export-oriented industries such as soybean farming. Increasingly, the victims are women, people with some education, and workers who could escape but have no alternative",
+     "dt": "2026-12-11T12:43:24+00:00",
+     "title": "The real story behind the new Netflix mini-series on JonBenét Ramsey, the six-year-old beauty queen murdered in 1996",
+     "link": "https://english.elpais.com/society/2026-12-11/the-real-story-behind-the-new-netflix-mini-series-on-jonbenet-ramsey-the-six-year-old-beauty-queen-murdered-in-1996.html",
+     "desc": "The streaming platform is releasing a six-part documentary featuring Melissa McCarthy and Clive Owen in the roles of the parents. Three decades later, the crime remains unsolved",
      "src": "El País English",
-     "lead": "Between 25,000 and 40,000 people are enslaved in the country each year, most of them in export-oriented industries such as soybean farming. Increasingly, the victims are women, people with some education, and workers who could escape but have no alternative “I started working at the age of eight, cleaning houses and caring for children in homes."
+     "lead": "The streaming platform is releasing a six-part documentary featuring Melissa McCarthy and Clive Owen in the roles of the parents. Three decades later, the crime remains unsolved The Murder of JonBenét Ramsey, which has just premiered on Netflix , transports viewers to one of America’s most well-known and controversial unsolved crimes."
     }
    ]
   },
@@ -830,44 +830,44 @@
    "flag": "🇲🇽",
    "items": [
     {
-     "dt": "2026-12-10T20:43:25+00:00",
-     "title": "Mexico in Numbers: How Mexico ranks on poverty, wages and inequality",
-     "link": "https://mexiconewsdaily.com/news/mexico-in-numbers-poverty-inequality/",
-     "desc": "Mexico has the lowest average wages among 33 developed nations, yet poverty and inequality have both fallen over the past decade. The post Mexico in Numbers: How Mexico ranks on poverty, wages and inequality appeared first on Mexico News Daily",
+     "dt": "2026-12-11T22:07:38+00:00",
+     "title": "Day of the Virgin of Guadalupe in Mexico City: Millions of pilgrims, thousands of security workers",
+     "link": "https://mexiconewsdaily.com/news/day-irgin-guadalupe-imexico-city-millions-pilgrims-thousands-security-workers/",
+     "desc": "Millions of pilgrims in and around the Basilica of Guadalupe — many from abroad — are pouring into Mexico City in anticipation of the Day of the Virgin of Guadalupe on Saturday. The post Day of the Virgin of Guadalupe in Mexico City: Millions of pilgrims, thousands of security workers appeared first on Mexico News Daily",
      "src": "Mexico News Daily",
-     "lead": "Last week, we published Part 3 of the MND Mexico Well-being Series , which focused on six indicators related to money: public social spending, household income, income poverty, income inequality, the gap between rich and poor and average annual wages."
+     "lead": "The single largest annual Catholic pilgrimage event in the world will commence in earnest at midnight Friday when millions of pilgrims in and around the Basilica of Our Lady of Guadalupe serenade the beloved “brown-skinned Virgin” with an emotional version of “Las Mañanitas.” Local government authorities are well-prepared for the annual celebration at Tepeya…"
     },
     {
-     "dt": "2026-12-10T20:00:37+00:00",
-     "title": "MND Local San Miguel de Allende: Holiday traditions and community spirit",
-     "link": "https://mexiconewsdaily.com/el-bajio/mnd-local-san-miguel-allende-holidays/",
-     "desc": "The holiday season has arrived in San Miguel de Allende — from Christmas tree lightings to Hanukkah celebrations — and posadas are coming soon. The post MND Local San Miguel de Allende: Holiday traditions and community spirit appeared first on Mexico News Daily",
+     "dt": "2026-12-11T21:58:16+00:00",
+     "title": "Opinion: How Mexico can turn its India ties into better jobs",
+     "link": "https://mexiconewsdaily.com/business/mexico-india-trade-ties-jobs-program/",
+     "desc": "Mexico-India trade talks offer a chance to connect Mexican students with paid training and local businesses with customers in India, writes Dr. Simran Keshwani of IndiaForth. The post Opinion: How Mexico can turn its India ties into better jobs appeared first on Mexico News Daily",
      "src": "Mexico News Daily",
-     "lead": "San Miguel de Allende is getting ready for the holidays in a big way, and the evidence is visible all over town. Homes, storefronts and churches are being decorated, Christmas lights are going up and community groups are holding annual holiday celebrations."
+     "lead": "In August 2026, Tata Consultancy Services and Google Cloud announced a new artificial intelligence centre in Mexico City. The Indian technology company said it already employed more than 12,000 people in Mexico and served more than 260 clients. The relationship with India is already part of the working lives of thousands of people here."
     },
     {
-     "dt": "2026-12-10T18:48:32+00:00",
-     "title": "Breaking: Peso breaks 20 to the dollar for the first time since April 2025",
-     "link": "https://mexiconewsdaily.com/business/peso-20-dollar-first-time-since-april-2025/",
-     "desc": "The currency touched 20.0145 per dollar Thursday mid-day, its weakest point since April 2025, a day after the Fed raised rates and signaled more hikes in 2027. The post Breaking: Peso breaks 20 to the dollar for the first time since April 2025 appeared first on Mexico News Daily",
+     "dt": "2026-12-11T20:41:50+00:00",
+     "title": "A record total of formal jobs and a new boost for community tourism: Friday’s mañanera recapped",
+     "link": "https://mexiconewsdaily.com/politics/record-total-formal-jobs-new-boost-community-tourism-fridays-mananera-recapped/",
+     "desc": "In a week of good economic news, the major long-term development Friday may be the new visitors' guides emphasizing Mexico's commitment to community tourism. The first nine are linked to in the article. The post A record total of formal jobs and a new boost for community tourism: Friday’s mañanera recapped appeared first on Mexico News Daily",
      "src": "Mexico News Daily",
-     "lead": "The Mexican peso slid past 20 to the US dollar on Thursday afternoon, its weakest level in more than a year and a half. Google Finance data showed the dollar touching 20.0145 pesos around midday Mexico City time, a gain of 1.2% on the day, before easing to just under 20."
+     "lead": "The first topic of President Claudia Sheinbaum’s Friday press briefing completed a week bookended by positive economic news for working Mexicans. National Social Security Institute (IMSS) director Zoé Robledo presented the agency’s November report showing a record number of jobs nationwide."
     },
     {
-     "dt": "2026-12-10T14:00:15+00:00",
-     "title": "Mexico’s educational crossroads: Learning to read isn’t enough",
-     "link": "https://mexiconewsdaily.com/mnd-intelligence/deep-dives/mexicos-educational-crossroads-learning-to-read/",
-     "desc": "In the third installment of our Mexico's Educational Crossroads series, Doris Chávez-Linville looks at ways to make the educational experience more interactive based on her own upbringing. The post Mexico’s educational crossroads: Learning to read isn’t enough appeared first on Mexico News Daily",
+     "dt": "2026-12-11T19:58:06+00:00",
+     "title": "Authorities seize 475 kilos of meth from lab hidden in Tijuana’s central wholesale market",
+     "link": "https://mexiconewsdaily.com/news/meth-lab-tijuana-central-wholesale-market/",
+     "desc": "In an operation supported by U.S. intelligence sharing, Mexican officials confiscated nearly half a tonne of drugs from a shop in border city's Central de Abastos. The post Authorities seize 475 kilos of meth from lab hidden in Tijuana’s central wholesale market appeared first on Mexico News Daily",
      "src": "Mexico News Daily",
-     "lead": "This is the third article in a series on education in Mexico and the choices that will shape the country’s future. For greater context, check out the first two installments of our “ Mexico’s educational crossroads ” series, which we hope will inform and inspire readers to get involved in their local communities to help address what could be one of Mexico’s g…"
+     "lead": "Federal authorities seized 475 kilograms of suspected methamphetamine and 360 liters of a similar liquid substance from a shop in Tijuana’s central wholesale market, Security Minister Omar García Harfuch announced Thursday. A 19-year-old man from Culiacán, Sinaloa, was arrested during the operation."
     },
     {
-     "dt": "2026-12-10T00:00:33+00:00",
-     "title": "The MND Economy Index™: Monetary policy and labor keeping Mexico’s economy ‘strong’",
-     "link": "https://mexiconewsdaily.com/mnd-intelligence/september-mnd-economy-index-monetary-policy-labor/",
-     "desc": "The latest MND Economy Index™ score — based mainly on data for September 2026 — was 73.5, one percentage point below our previous reading. Find out where Mexico's economy remains strong and where it is showing weakness. The post The MND Economy Index™: Monetary policy and labor keeping Mexico’s economy ‘strong’ appeared first on Mexico News Daily",
+     "dt": "2026-12-11T17:00:33+00:00",
+     "title": "MND Local CDMX: New art spaces, pricier flights and Metro upgrades",
+     "link": "https://mexiconewsdaily.com/mexico-city-plus/mnd-local-cdmx-new-art-spaces/",
+     "desc": "The latest news from Mexico City includes two new art spaces in Chapultepec, rising airport usage fees, and a proposed major overhaul for Metro Line 3. The post MND Local CDMX: New art spaces, pricier flights and Metro upgrades appeared first on Mexico News Daily",
      "src": "Mexico News Daily",
-     "lead": "Welcome to the seventh edition of the MND Economy Index™ , part of the MND Intelligence™ suite of data products from Mexico News Daily. The MND Economy Index™ is a 10-pillar, 19-indicator composite index that compiles a broad range of economic data into a single score between 0 and 100, giving Mexico News Daily readers a clear, accessible picture of how the…"
+     "lead": "From new cultural hubs in Chapultepec to rising airport fees and a proposed multibillion-peso Metro overhaul, Mexico City is gearing up for a busy 2027. A post shared by Bosque de Chapultepec (@chapultepeccdmx) Two art spaces are finding a home in Mexico City’s wider Chapultepec Park neighborhood, further solidifying the capital’s green lung as a hub of cult…"
     }
    ]
   },
@@ -877,43 +877,43 @@
    "flag": "🇮🇩",
    "items": [
     {
-     "dt": "2026-12-10T14:05:02+00:00",
-     "title": "Papuans protest across Indonesia, urge new referendum",
-     "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQOG44bXo5YlgyT0g1YUVfUFRkbTJZRkZoWm5CWU5zekZuZ3FOQnliU2tHeXFNUGxlUEFHbVlqZTZpS1RoazdvS1Q4Wjg0SWFzOFlCR2tjQjRFLURLT1RPUWZCMnBtN1NjVjAyZE5XT2llbFp1U1ZFRUZSd0xZNXh6Y05xR2xFdGZwV0xtUnlsTV9hVmJ0N2JBTFByXzlycGp4bkI1YQ?oc=5",
-     "desc": "Papuans protest across Indonesia, urge new referendum The Armidale Express",
-     "src": "The Armidale Express",
+     "dt": "2026-12-11T20:47:40+00:00",
+     "title": "Indonesia elects new vice president as authorities probe alleged plot - Oregon Public Broadcasting",
+     "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQQXJnRDJ4NHp5M0JBOVN3QkJ4cG53cVFwd3RZZ1BoSWg3LWFDdjNsUVZaQzdiREN5LVl4OWw0NGNvZm51czg2dzRQLVJ5TzVfbzVMTjFiU3ExbTBhNDZEaW1jeGZ6T0hlZVJFUnZkQWw5V1pfVWpLOXVxbXZnTF8wMmlFZzJvSmpMa3I1NUFNOGkzWXpzVmJfd3NWSEdZZmZ0YU1VQ3ZiMEFXMTlBb0E?oc=5",
+     "desc": "Indonesia elects new vice president as authorities probe alleged plot Oregon Public Broadcasting - OPB",
+     "src": "Oregon Public Broadcasting - OPB",
      "lead": ""
     },
     {
-     "dt": "2026-12-10T12:08:10+00:00",
-     "title": "Papua's rights crisis takes center stage on Human Rights Day",
-     "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxOT1JSb2RLSFlCYWttZkhqdzcxcDNsU0NYZHdKUkhKZlpOUFVBWjRBS0dNX0dZeFg1WUR2SFB0Ri15MEVhVDlUWVpsQ1FWbjhJemx0bDJsaUhNUHgtWWhETjJQTEpJd0dBWThTRXJOSnB4MzNRWjl1eGs2Q0NYTTV5ZlZ1b3NHQjJZUjljcU1vUDRPelJVNERpd3liR2s1NVRJWlVxMEl4MDhmdkhGUXlQVEhKdUJocmVJQXNnMk4xUm9HSmY4SzJjYmpROEJPSTBwTDJmc1kxOXBQQ24yNVIwOXpkaVRXSlVhdHFFTw?oc=5",
-     "desc": "Papua's rights crisis takes center stage on Human Rights Day The Jakarta Post",
-     "src": "The Jakarta Post",
+     "dt": "2026-12-11T17:01:50+00:00",
+     "title": "Indonesia’s Critical Minerals: Escaping the New Resource Trap",
+     "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxONVloUUtLV2pVOFF1UGEyQ3M5NjJ5bUprMHhScDhoTVFjZWNhTmJ2OVhDeUE1dXFtU19Sd3l0MFMtajFnNS1xUElRVFpSZENvUG9BWXVjY1RiMHd1NFBhR1BoWkRSSDFmcEtHTGxPb1B0dEwyZXZ4RnhreHdsTi15c2E4dw?oc=5",
+     "desc": "Indonesia’s Critical Minerals: Escaping the New Resource Trap Foreign Policy in Focus",
+     "src": "Foreign Policy in Focus",
      "lead": ""
     },
     {
-     "dt": "2026-12-10T12:07:08+00:00",
-     "title": "Indonesia leverages marine spatial planning for economic strength",
-     "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNa1cydFNkZU1uamkydHp4VmhxcEVqSGs0Sk9uQVM1b3Bfa3ppMURLbS0wU01seTVFVHh4aEpaUUVvRHFYUEpSTExxc2sxbU84U0doR2NsRDdRYU5sVmJKTmF5ZGhITXdUWUFkRzNxNUh4ckpadUJ6TUlCM05fY1ZoYjl2MklXU2RVU2FoZWpDRkRRYThGZ2hfRlhaWTN5MjFoQzA4SWd30gGrAUFVX3lxTE83WURBT3g0SDEwNTNlZHpqeXVGaEh1b1ZqMWduLWY1aC1sWjlUckdxSm9veE4xb0hBek1fbkp0ZUhjWC1rVGxmRTF0THFpdDNYWTJ1Q1N2UldPX293dU9aWFFGMURUQ2RNVGxsZjQ0M2huR2xBVHRrWmljYnhfSmxZTHlOOWNsZUprSVg3cGptaWx1VmY2WExEY1FhNDhvWW9wSl9LYWFyc2VlWQ?oc=5",
-     "desc": "Indonesia leverages marine spatial planning for economic strength ANTARA News",
-     "src": "ANTARA News",
+     "dt": "2026-12-11T16:24:01+00:00",
+     "title": "Indonesia’s car sales rise 19.2% as government points to resilient consumer demand",
+     "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOMUNzdkxVU2QyZ0FVUWRGZWZJUGMyWDdvYVk0X3JZQW1PTGtDTnozWndYRzExUmhhVmxRbUYyZDlSZEh1SzV0Q05BTzI2Q0VQWjhTR202VGE4eFVZSDZpaVJWNE9FSm05bWk2TDBnaE15b3IwZGJjLS1sYjhJaERLRHVvVUNCaGtFb1dORmhIUmtrZ01jalptU0RuS01lb3gtRnpVY1NYX0lwU0hnNXV5NThGd1lQaHF0TEF2cWRkR1ZVOHhqcjVtU05nQlRFR3NhTnZYa240OA?oc=5",
+     "desc": "Indonesia’s car sales rise 19.2% as government points to resilient consumer demand Indonesia Business Post",
+     "src": "Indonesia Business Post",
      "lead": ""
     },
     {
-     "dt": "2026-12-10T11:59:50+00:00",
-     "title": "Indonesia Lists 2026 Achievements as UN Human Rights Council President",
-     "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNRXprczR3N1N6N3JQQVYxQV9VZHBKcUt1aDVqRE13a2tiSm5JVTZ6N0prTlVmcUF3alRmejZVX25tU09tRFN5cHY4MUFrZEpXUzF2eHVCaHlhQk1BeUJGNWxsVW5xTExxbW84c056TkZKTEhYR0xBTjdlSDlRTFJhM3hGZkw4Y1o3dXpGazFPcDNpMzdzd2hhWUJvazRjMlc2RnExVw?oc=5",
-     "desc": "Indonesia Lists 2026 Achievements as UN Human Rights Council President Tempo.co English",
+     "dt": "2026-12-11T16:18:45+00:00",
+     "title": "Top 3 News: Viral Indonesia's 'Worst Government' Claim, Amran Sworn In as VP",
+     "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPMlcxN3dnZk1oc3VhcG9vTVQzZUhZSjdaWXl0RmpJNzZ2ekZLVDNIRUZ5bWxqLWRPVWtTVnZZSmIzZXlBdGdpVVdMY0xnN3ZMNV8zUmc0bkE2bzE1dmpJZkdURllPWnVFbUs0ZHJTSzd2OXRIYjlQOXNvYkoxbnN2YkozNVY2Zmt1YUdEeGxkVTBtTzFqUFg0MEQwLV9GRE9ESEdyaGZn?oc=5",
+     "desc": "Top 3 News: Viral Indonesia's 'Worst Government' Claim, Amran Sworn In as VP Tempo.co English",
      "src": "Tempo.co English",
      "lead": ""
     },
     {
-     "dt": "2026-12-10T11:14:34+00:00",
-     "title": "Indonesia Opens a USD194 Billion Investment Gateway:",
-     "link": "https://news.google.com/rss/articles/CBMigwJBVV95cUxNeWg0cUtWVTVBcF9ZVklxdWUwa2ZqVVJ5S1FFd01ZdzJhTnhOZmRaODgwZmZSd3BDSk95MEJhUEtVdGhZdHRjSDNPcThSNmpnNi1MMmplX1hHNEU1U2ZlWFpqT0N3aUMxWmxzU2E5aWFya29ibEVTaTU3VDByNkdfaElQRWRMZU9aNDVVMjJYa01ISVo0ODZCaTJVNG5PVDdkekJTN2ZuMHZfa2ZzUlRYWXZsWktiOFliQ3ZBbzk4UEZYYW10TW5XSmYzcFRmeFdXbmZXZlY3UkRNNWRic0FKZmFZM3ZJME5sWlFyYnJLVThrM3Vjcy0zVFFYUm8zemtlLXVB?oc=5",
-     "desc": "Indonesia Opens a USD194 Billion Investment Gateway: Spherical Insights",
-     "src": "Spherical Insights",
+     "dt": "2026-12-11T15:32:53+00:00",
+     "title": "Indonesia picks agriculture minister Amran Sulaiman as new vice president",
+     "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPUjBNUmpoeUUxUVRzaThfdnNCZFBoakxDTDBWdjNnMGIzczA2emVGMzRpUDlDdWJIWXI0ZC1INFREbWRqZk0xdHBxQmJLd2hvNmtuY2tDQlB1WU04LUVPRnJERnY0ZEJ1bG4wM2N5MHZQeF9kcHlsUThnQ2o3SU8tUFlCeHFsU1Nuc0szNVFkTDFTMjM3dTR5U3F0VWZKaHc3MDB0Y05oQTBHTmRzSnFtTGc5ZTRCUdIBuwFBVV95cUxQd2QzeWxaQXBfWUluOXNmd2dXSDk4QjQ4RlY3Q2hCLTNXZkNTWEZ1UjVZVGZ2MlN6aDk2V1lzMWY1VVFaT0VQOEN2VXBMTDltTHM1Zl9aZWcxakgyd05zQ1NqTEZrTjFQM0Mycl9BM24xNEl6VTNLT2EwQ0pEN1JuVHFIRzB1NGNxZGhybko2RUkwOEN6UnJtYTJWVVFWZDN4bmkzdjZQS0pRdUtEd1F4RHc0RXZXX3hXSWNZ?oc=5",
+     "desc": "Indonesia picks agriculture minister Amran Sulaiman as new vice president Al Jazeera",
+     "src": "Al Jazeera",
      "lead": ""
     }
    ]
@@ -924,28 +924,36 @@
    "flag": "🇹🇷",
    "items": [
     {
-     "dt": "2026-12-10T22:27:00+03:00",
-     "title": "Mural supporting Palestinians unveiled at İstanbul’s iconic İMÇ",
-     "link": "https://bianet.org/haber/mural-supporting-palestinians-unveiled-at-istanbuls-iconic-imc-326258",
-     "desc": "The artwork features Palestinian doctor Hussam Abu Safiya, whom Israel has held for two years, alongside communities disproportionately affected by the genocidal war on Gaza.",
+     "dt": "2026-12-11T18:00:00+03:00",
+     "title": "Out with the old, in with the old, 2026-2027",
+     "link": "https://bianet.org/yazi/out-with-the-old-in-with-the-old-2026-2027-326303",
+     "desc": "I wish you all hope and peace at Christmas and throughout the new year, looking at and tendering those green shoots that are springing up everywhere.",
      "src": "Bianet English",
-     "lead": "The artwork features Palestinian doctor Hussam Abu Safiya, whom Israel has held for two years, alongside communities disproportionately affected by the genocidal war on Gaza."
+     "lead": "I wish you all hope and peace at Christmas and throughout the new year, looking at and tendering those green shoots that are springing up everywhere."
     },
     {
-     "dt": "2026-12-10T17:05:00+03:00",
-     "title": "Turkey reinstates two Kurdish mayors in unprecedented move amid peace process",
-     "link": "https://bianet.org/haber/turkey-reinstates-two-kurdish-mayors-in-unprecedented-move-amid-peace-process-326252",
-     "desc": "Mardin Mayor Ahmet Türk and Siirt Mayor Sofya Alağaş have been reinstated.",
+     "dt": "2026-12-11T17:53:00+03:00",
+     "title": "Pro-Kurdish daily investigated over coverage of PKK despite group’s disbandment",
+     "link": "https://bianet.org/haber/pro-kurdish-daily-investigated-over-coverage-of-pkk-despite-groups-disbandment-326302",
+     "desc": "Publishing PKK statements was frequently grounds for criminal investigations, a practice that has ceased during the ongoing peace process.",
      "src": "Bianet English",
-     "lead": "Mardin Mayor Ahmet Türk and Siirt Mayor Sofya Alağaş have been reinstated."
+     "lead": "Publishing PKK statements was frequently grounds for criminal investigations, a practice that has ceased during the ongoing peace process."
     },
     {
-     "dt": "2026-12-10T15:09:00+03:00",
-     "title": "Constitutional Court finds new rights violations over failure to implement internet censorship ruling",
-     "link": "https://bianet.org/haber/constitutional-court-finds-new-rights-violations-over-failure-to-implement-internet-censorship-ruling-326244",
-     "desc": "\"The conduct of the judicial authorities effectively amounts to a refusal to implement a Constitutional Court judgment, rendering meaningless all the safeguards,\" said the court.",
+     "dt": "2026-12-11T15:10:00+03:00",
+     "title": "Neither tried nor released: Anti-NATO protester’s case lingering for months",
+     "link": "https://bianet.org/haber/neither-tried-nor-released-anti-nato-protesters-case-lingering-for-months-326290",
+     "desc": "“No one is taking responsibility for his detention. The NATO summit has come and gone, and many of those arrested have been released. My son is still in prison,\" says Halil Yakut's mother.",
      "src": "Bianet English",
-     "lead": "\"The conduct of the judicial authorities effectively amounts to a refusal to implement a Constitutional Court judgment, rendering meaningless all the safeguards,\" said the court."
+     "lead": "“No one is taking responsibility for his detention. The NATO summit has come and gone, and many of those arrested have been released. My son is still in prison,\" says Halil Yakut's mother."
+    },
+    {
+     "dt": "2026-12-11T14:03:00+03:00",
+     "title": "Planned wind farm in Tekirdağ faces objections over 'unscientific' environmental assessment",
+     "link": "https://bianet.org/haber/planned-wind-farm-in-tekirdag-faces-objections-over-unscientific-environmental-assessment-326287",
+     "desc": "The environmental impact assessment for a planned 23-turbine wind farm was found to contain serious shortcomings in scientific rigor, environmental analysis and regulatory compliance.",
+     "src": "Bianet English",
+     "lead": "The environmental impact assessment for a planned 23-turbine wind farm was found to contain serious shortcomings in scientific rigor, environmental analysis and regulatory compliance."
     },
     {
      "dt": "2026-12-10T12:52:00+03:00",
@@ -954,14 +962,6 @@
      "desc": "Water levels in dams supplying Istanbul have risen sharply following heavy rainfall in recent months, with the average occupancy rate reaching 74.5% as of Dec. 9, according to data...",
      "src": "Daily Sabah",
      "lead": "Water levels in dams supplying Istanbul have risen sharply following heavy rainfall in recent months, with the average occupancy rate reaching 74.5% as of Dec. 9, according to data from the Istanbul Water and Sewerage Administration (ISKI). The rate stood at 17.81% on the same date last year , marking a more than fourfold increase."
-    },
-    {
-     "dt": "2026-12-08T11:18:00+03:00",
-     "title": "1 dead, 1 missing after fishing trip on Lake Terkos in Istanbul",
-     "link": "https://www.dailysabah.com/turkiye/istanbul/1-dead-1-missing-after-fishing-trip-on-lake-terkos-in-istanbul",
-     "desc": "One person has died, another has been found alive and a third remains missing after three people went fishing on Lake Terkos in Istanbul, with search and rescue operations continui...",
-     "src": "Daily Sabah",
-     "lead": "One person has died, another has been found alive and a third remains missing after three people went fishing on Lake Terkos in Istanbul, with search and rescue operations continuing Tuesday. Adem Hira's body was recovered, while Selçuk Aşıkkutlu was found alive by local fishermen and taken to hospital for treatment."
     }
    ]
   },
@@ -971,44 +971,44 @@
    "flag": "🇸🇦",
    "items": [
     {
-     "dt": "2026-12-10T18:41:27+00:00",
-     "title": "Saudi Arabia, Denmark Enter New Phase of Major Projects and Localization of Strategic Industries",
-     "link": "https://english.aawsat.com/node/5351403",
+     "dt": "2026-12-11T17:50:49+00:00",
+     "title": "Coventry to File Dossier Over Man Utd Delay, Says Lampard",
+     "link": "https://english.aawsat.com/node/5351692",
      "desc": "",
-     "src": "Asharq Al-Awsat",
-     "lead": "Economic relations between Saudi Arabia and Denmark are moving into a new phase of investment partnership, as Danish companies expand their presence in the Saudi market through major projects in the pharmaceutical, food, logistics, and renewable energy sectors."
+     "src": "taxonomy/term/2",
+     "lead": "Coventry manager Frank Lampard said Friday that the club intends to file a dossier to the Premier League over the delayed kick-off in last week's match at Manchester United. The game at Old Trafford, which United won 3-1, was scheduled to kick off at 1500 GMT but eventually started about 95 minutes late."
     },
     {
-     "dt": "2026-12-10T18:24:14+00:00",
-     "title": "Erdogan Plans Syria Visit Soon at Sharaa’s Invitation",
-     "link": "https://english.aawsat.com/node/5351401",
+     "dt": "2026-12-11T17:48:04+00:00",
+     "title": "Syria Urges New Israel Govt to Reverse Netanyahu’s ‘Escalation’ Policy",
+     "link": "https://english.aawsat.com/node/5351691",
      "desc": "",
-     "src": "Asharq Al-Awsat",
-     "lead": "Turkish President Recep Tayyip Erdogan plans to visit Syria soon, nearly 15 years after his last trip to Damascus in January 2011, when he was prime minister. Omer Celik, deputy chairman and spokesman for the ruling Justice and Development Party (AKP), said Ankara and Damascus were working to set a date for the visit following repeated invitations from Syria…"
+     "src": "taxonomy/term/2",
+     "lead": "Syria on Friday urged Israel's new government under Prime Minister Gadi Eisenkot to abandon what it called a \"policy of escalation\" pursued by his predecessor Benjamin Netanyahu, a day after it was sworn in."
     },
     {
-     "dt": "2026-12-10T18:01:24+00:00",
-     "title": "Israel Watches Developments in Lebanon, Prepares for Possible Confrontation",
-     "link": "https://english.aawsat.com/node/5351396",
+     "dt": "2026-12-11T17:42:55+00:00",
+     "title": "Trump Says Putin Agreed to 2 Holiday Ceasefires with Ukraine and Finalized a Prisoner Exchange",
+     "link": "https://english.aawsat.com/node/5351690",
      "desc": "",
-     "src": "Asharq Al-Awsat",
-     "lead": "Israel may be officially silent, but it is closely watching developments in Lebanon. Despite the preoccupation with forming a new Israeli government, the country's media have given extensive coverage to events in Beirut, tracking every official and unofficial statement, political stance, move and protest, as well as analysis and headlines across Lebanese med…"
+     "src": "taxonomy/term/2",
+     "lead": "President Donald Trump said Russian President Vladimir Putin agreed to a pair of holiday ceasefires in Ukraine and finalized a prisoner exchange during a Friday phone call between the leaders. Trump said on his Truth Social platform that he had a “very productive conversation” with Putin that resulted in an agreement to suspend fighting from Dec."
     },
     {
-     "dt": "2026-12-10T17:37:15+00:00",
-     "title": "Saudi Culture Ministry Signs MoU with Middle East Institute to Enhance Cultural Exchange",
-     "link": "https://english.aawsat.com/node/5351389",
+     "dt": "2026-12-11T17:40:46+00:00",
+     "title": "Kyiv Car Bomb Kills General, 25 People Dead in ‘Insane’ Bus Strikes",
+     "link": "https://english.aawsat.com/node/5351688",
      "desc": "",
-     "src": "Asharq Al-Awsat",
-     "lead": "The Saudi Ministry of Culture signed a memorandum of understanding (MoU) with the Middle East Institute (MEI) on Thursday to strengthen mutual cooperation and cultural exchange across various cultural fields, as well as in cultural diplomacy, arts management, and capacity building."
+     "src": "taxonomy/term/2",
+     "lead": "A car bomb in central Kyiv killed a general and three other people on Friday in a rare attack targeting top security personnel, which Ukraine said was a terrorist act by Russia aimed at destabilizing the country. Hours later, Russian strikes on two passenger buses in southeastern Ukraine's Zaporizhzhia killed at least 25 people, officials said."
     },
     {
-     "dt": "2026-12-10T17:24:54+00:00",
-     "title": "Dortmund Keeper Kobel Out Until January Following Knee Surgery",
-     "link": "https://english.aawsat.com/node/5351382",
+     "dt": "2026-12-11T17:32:17+00:00",
+     "title": "Syria Hopes for Breakthrough in Sweida Crisis after Netanyahu’s Departure",
+     "link": "https://english.aawsat.com/node/5351687",
      "desc": "",
-     "src": "Asharq Al-Awsat",
-     "lead": "Borussia Dortmund goalkeeper Gregor Kobel will miss the remaining two matches of the year after having knee surgery, the Bundesliga leaders said on Thursday. The Switzerland keeper was in the starting lineup for Dortmund's last-gasp ⁠2-1 win over ⁠Inter Milan in the Champions League on Wednesday before having a planned arthroscopic surgery in his left knee ⁠…"
+     "src": "taxonomy/term/2",
+     "lead": "The departure of Benjamin Netanyahu and the rise of Gadi Eisenkot as Israel's prime minister could pave the way for a breakthrough in Syria's Sweida crisis by ending Israeli interference in Syrian affairs, said Suleiman Abdul Baqi, head of the city's Internal Security Directorate."
     }
    ]
   },
@@ -1018,44 +1018,44 @@
    "flag": "🇳🇱",
    "items": [
     {
-     "dt": "2026-12-10T15:52:43+00:00",
-     "title": "Sugar tax to push up prices of sweet foods from 2030",
-     "link": "https://www.dutchnews.nl/2026/12/sugar-tax-to-push-up-prices-of-sweet-foods-from-2030/",
-     "desc": "The cabinet plans to tax packaged food containing more than 13% sugar from January 2030, with the rate rising in...",
+     "dt": "2026-12-11T15:43:11+00:00",
+     "title": "Cabinet confirms two major nuclear plants for Zeeland",
+     "link": "https://www.dutchnews.nl/2026/12/cabinet-confirms-two-major-nuclear-plants-for-zeeland/",
+     "desc": "The Dutch cabinet has confirmed that the first two new large nuclear power stations will be built near Terneuzen in...",
      "src": "DutchNews",
-     "lead": "See more DutchNews articles in your Google search results See more DutchNews articles in your Google search results The cabinet plans to tax packaged food containing more than 13% sugar from January 2030, with the rate rising in steps as the sugar content goes up."
+     "lead": "See more DutchNews articles in your Google search results See more DutchNews articles in your Google search results The Dutch cabinet has confirmed that the first two new large nuclear power stations will be built near Terneuzen in Zeeland."
     },
     {
-     "dt": "2026-12-10T15:05:19+00:00",
-     "title": "Disputed Rembrandt painting sells for €22m in London",
-     "link": "https://www.dutchnews.nl/2026/12/disputed-rembrandt-painting-sells-for-e22m-in-london/",
-     "desc": "A painting thought to be a work of Rembrandt’s has sold for £18.9 million (around €22 million) by auction house...",
+     "dt": "2026-12-11T15:15:03+00:00",
+     "title": "EU rules that all shops have to accept cash",
+     "link": "https://www.dutchnews.nl/2026/12/eu-rules-that-all-shops-have-to-accept-cash/",
+     "desc": "Shops and businesses across the EU will no longer be allowed to refuse cash under new rules agreed in Brussels...",
      "src": "DutchNews",
-     "lead": "See more DutchNews articles in your Google search results See more DutchNews articles in your Google search results A painting thought to be a work of Rembrandt’s has sold for £18.9 million (around €22 million) by auction house Sotheby’s in London."
+     "lead": "See more DutchNews articles in your Google search results See more DutchNews articles in your Google search results Shops and businesses across the EU will no longer be allowed to refuse cash under new rules agreed in Brussels on Friday, according to broadcaster NOS ."
     },
     {
-     "dt": "2026-12-10T14:08:52+00:00",
-     "title": "Childcare set to cost low-income families more in 2027",
-     "link": "https://www.dutchnews.nl/2026/12/childcare-set-to-cost-low-income-families-more-in-2027/",
-     "desc": "Families on lower incomes will pay more for childcare next year, according to calculations by broadcaster NOS. Large providers are...",
+     "dt": "2026-12-11T14:44:52+00:00",
+     "title": "PSV backs pregnant star Melanie Bross with new two-year contract",
+     "link": "https://www.dutchnews.nl/2026/12/psv-backs-pregnant-star-melanie-bross-with-new-two-year-contract/",
+     "desc": "Football star Melanie Bross, who plays for Eindhoven club PSV, has had her contract extended while she is pregnant with...",
      "src": "DutchNews",
-     "lead": "See more DutchNews articles in your Google search results See more DutchNews articles in your Google search results Families on lower incomes will pay more for childcare next year, according to calculations by broadcaster NOS . Large providers are raising their hourly prices by about 4.5% in 2027."
+     "lead": "See more DutchNews articles in your Google search results See more DutchNews articles in your Google search results Football star Melanie Bross, who plays for Eindhoven club PSV, has had her contract extended while she is pregnant with her first child."
     },
     {
-     "dt": "2026-12-10T11:50:34+00:00",
-     "title": "Dutch children’s author Jacques Vriens donates archive to museum",
-     "link": "https://www.dutchnews.nl/2026/12/dutch-childrens-author-jacques-vriens-donates-archive-to-museum/",
-     "desc": "Children’s author Jacques Vriens (80), whose books have been read in Dutch primary schools for 50 years, has handed over...",
+     "dt": "2026-12-11T13:30:49+00:00",
+     "title": "Podcast: The We Didn’t Start The Hydrogen Fire Edition",
+     "link": "https://www.dutchnews.nl/2026/12/podcast-the-we-didnt-start-the-hydrogen-fire-edition/",
+     "desc": "It’s a shorter podcast this week because of personal circumstances (nothing alarming: no need to send food). We’ll be back...",
      "src": "DutchNews",
-     "lead": "See more DutchNews articles in your Google search results See more DutchNews articles in your Google search results Children’s author Jacques Vriens (80), whose books have been read in Dutch primary schools for 50 years, has handed over a large part of his personal archive to the Literatuurmuseum in The Hague."
+     "lead": "See more DutchNews articles in your Google search results See more DutchNews articles in your Google search results It’s a shorter podcast this week because of personal circumstances (nothing alarming: no need to send food). We’ll be back with the regular round-up of the week’s news next week."
     },
     {
-     "dt": "2026-12-10T10:26:26+00:00",
-     "title": "Cabinet considers foreign sabotage in Rotterdam hydrogen leak",
-     "link": "https://www.dutchnews.nl/2026/12/cabinet-considers-foreign-sabotage-in-rotterdam-hydrogen-leak/",
-     "desc": "Justice minister David van Weel has said the cabinet is seriously considering whether another country, such as Russia, was behind...",
+     "dt": "2026-12-11T11:52:40+00:00",
+     "title": "Everything, including the dogs, is going to the dogs",
+     "link": "https://www.dutchnews.nl/2026/12/everything-including-the-dogs-is-going-to-the-dogs/",
+     "desc": "Our regular columnist Molly Quell is skeptical of a new initiative that aims to improve the lives of dogs. The...",
      "src": "DutchNews",
-     "lead": "See more DutchNews articles in your Google search results See more DutchNews articles in your Google search results Justice minister David van Weel has said the cabinet is seriously considering whether another country, such as Russia, was behind the leak that set a hydrogen pipeline in Rotterdam’s port on fire on Sunday night."
+     "lead": "See more DutchNews articles in your Google search results See more DutchNews articles in your Google search results Our regular columnist Molly Quell is skeptical of a new initiative that aims to improve the lives of dogs. The government has launched a new campaign – specifically, the Ministry of Agriculture, Fisheries, Food Security and Nature."
     }
    ]
   },
@@ -1065,43 +1065,43 @@
    "flag": "🇨🇭",
    "items": [
     {
-     "dt": "2026-12-10T19:53:42+00:00",
-     "title": "New Swiss Minister Marco Chiesa Will Lead Economy Department",
-     "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPd09zRVV2dWc1S1RzUllUSnZyZXMzUlE5NTNUcE4xeWhTbGJ0M200UW53ZGFtaExiMTh2cExfMUpZcWtlc0lnc1dQT0YxZy14VVAxUl9NajMzOGlXcEpvNGpaalhaVWFlLUZlcVJONmY4TGNVOFpkQ3cxTWZxelJaYU5pV3lDTEpnbWw3dUFaTWZQZVNCWHVmcGJWMkJEcW1mb3JQV1FIcGJYenZmbkw5cw?oc=5",
-     "desc": "New Swiss Minister Marco Chiesa Will Lead Economy Department Bloomberg",
-     "src": "Bloomberg",
+     "dt": "2026-12-11T22:53:43+00:00",
+     "title": "New-generation night train now links Zurich, Basel and Amsterdam",
+     "link": "https://lenews.ch/2026/12/11/new-generation-night-train-now-links-zurich-basel-and-amsterdam/",
+     "desc": "A new-generation night train began operating between Zurich, Basel and Amsterdam on Wednesday evening. Austria’s national railway operator, ÖBB, has introduced its latest Nightjet trains on the route, following their deployment on services linking Zurich with Hamburg and Vienna. The inaugural service was due to arrive in Amsterdam on Thursday morning for an official naming […]",
+     "src": "Le News",
+     "lead": "A new-generation night train began operating between Zurich, Basel and Amsterdam on Wednesday evening. Austria’s national railway operator, ÖBB, has introduced its latest Nightjet trains on the route, following their deployment on services linking Zurich with Hamburg and Vienna."
+    },
+    {
+     "dt": "2026-12-11T22:33:38+00:00",
+     "title": "Swiss residents are moving home the least in a decade",
+     "link": "https://lenews.ch/2026/12/11/swiss-residents-are-moving-home-the-least-in-a-decade/",
+     "desc": "The Swiss are becoming increasingly reluctant to move home. In 2025 just 9.1% of Switzerland’s residents changed address, the lowest proportion in a decade, according to figures published on Monday by the Federal Statistical Office (FSO). Some 692,000 people moved home within Switzerland in 2025, down from 769,000 in 2020. Over the period, the propensity […]",
+     "src": "Le News",
+     "lead": "The Swiss are becoming increasingly reluctant to move home. In 2025 just 9.1% of Switzerland’s residents changed address, the lowest proportion in a decade, according to figures published on Monday by the Federal Statistical Office (FSO) . Some 692,000 people moved home within Switzerland in 2025, down from 769,000 in 2020."
+    },
+    {
+     "dt": "2026-12-11T22:18:07+00:00",
+     "title": "FILM: VIENDRA LA RÉVOLUTION **** one of the finest Iranian films",
+     "link": "https://lenews.ch/2026/12/11/film-viendra-la-revolution-one-of-the-finest-iranian-films/",
+     "desc": "11 December 2026 VIENDRA LA RÉVOLUTION **** (vo Farsi) This is one of the finest, most balanced Iranian films I have seen on the transformation of the Islamic Revolution of 1979. Or should I say, the transformation of a family suffering through its evolution? This documentary by Pegah Ahangarani tells of her early years, when […]",
+     "src": "Le News",
+     "lead": "This is one of the finest, most balanced Iranian films I have seen on the transformation of the Islamic Revolution of 1979. Or should I say, the transformation of a family suffering through its evolution? This documentary by Pegah Ahangarani tells of her early years, when some people thought the revolution would be a liberating force."
+    },
+    {
+     "dt": "2026-12-11T12:42:32+00:00",
+     "title": "Swiss government weighs drug pricing changes to bolster pharma competitiveness",
+     "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQUWpiNWFobXJEUGpHYzJtN2tRWFJJakJ6VG1DNVZ3OFNicmpFdktoaGFWWE96RlgyZHc4ZjNhWFIzUElvV01FbWR1dU1PVzZfLU12QXd4Y1pDelNoTm43OVdRanU1ajVORzBwRUY3WWlnMnJlekhYMEk3MUlhYVZGQ0g4ZDlHWk5hR3hrRTkyNEtETVZBeTNSOTlBMA?oc=5",
+     "desc": "Swiss government weighs drug pricing changes to bolster pharma competitiveness Traders Union",
+     "src": "Traders Union",
      "lead": ""
     },
     {
-     "dt": "2026-12-10T08:23:16+00:00",
-     "title": "Switzerland Eases Restrictions On War Material Exports",
-     "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPN1R2c1NHVmpiZzBMTldlSW1GamNqam5XYXp5M01CcnFfYXlnQXMyTHREVk9JV1NRLUNaa3MzV1FSdVhscHJkdVAzTDN1VzFsMjQ3bGE4MFBjSWNtejd3YzNKQXV1dGJtdFYtbHgxd3ZqM1ZmX0NoLTNBVnpnVENpckpjZDlfcWtkTThMa3hDb2xQc2pPSHlYRVdZa0tON0REMVA0LW96TVNrODhzdzZ4YU1kUzNqdW00em8tZXJBN3RmWDhHOUVNWQ?oc=5",
-     "desc": "Switzerland Eases Restrictions On War Material Exports Legal 500",
-     "src": "Legal 500",
-     "lead": ""
-    },
-    {
-     "dt": "2026-12-10T06:25:57+00:00",
-     "title": "Federal Council elections on 9 December",
-     "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE12YkNCV29NR2tHRFNSd2c4T0h2M05xT2FFQVpJZHhDb1lGY2JnSDRHdk5kc3lnYU9HR0JqalJFQ1FLN0NHb3BIRGJwb3p2QS1tcEVpTlFCYzNaUkxmUDJ3VWlvdy10X0tCQXcyWnBnNXp0Umc?oc=5",
-     "desc": "Federal Council elections on 9 December admin.ch",
-     "src": "admin.ch",
-     "lead": ""
-    },
-    {
-     "dt": "2026-12-10T06:25:19+00:00",
-     "title": "Politician who raised the issue of the position of Serbs in Kosovo has been elected to the Swiss government",
-     "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOenA4N3lCTm5Oc2JnYi1QaHpiU3dXLU9qM095MXVMTVFIQ0RhQzY5MkZQUFJZMmpsSnFIby11azhZR0lzOWJDd1dsVGNRcGd4RFZaXzdoMmFTcGNKM19GTTd1QjJyaW5DYW96eVhwTTJHa0U2TWdjZ3ByZmp3Z1JiWC1sNlZnZkx6QUFVcWdZMHp3UmV5UGdKQkVnNkxCemk3U3VQZGpINVpzTlVXcms5amlWYWpGU3NtVExaNzN1MEppWUQxN2NzZEo2Uko0SV9KNVQ3eA?oc=5",
-     "desc": "Politician who raised the issue of the position of Serbs in Kosovo has been elected to the Swiss government Слободен печат",
-     "src": "Слободен печат",
-     "lead": ""
-    },
-    {
-     "dt": "2026-12-09T22:01:00+00:00",
-     "title": "Foreign Minister Ignazio Cassis elected as Switzerland President",
-     "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPd3hfNExGYkdMR190T204Y0d1SkVseS13S0tSbnVxeTlWV3NIRFVVNnpJZVhVeWJjVlF3Z0Z3RnQ4b3pCNmdLN0FnVDVqQlJXUzdpRXc2c3laZ012Q0RhUmdSQjJkbzBYTEJXU2lzLWxfc25rMmZsbVFJRkFQYS11LWZPemlOOG9LSHRlS0JtWUJtOHJ4SVE?oc=5",
-     "desc": "Foreign Minister Ignazio Cassis elected as Switzerland President chagua.co.ke",
-     "src": "chagua.co.ke",
+     "dt": "2026-12-11T09:21:01+00:00",
+     "title": "Snow in Switzerland: Federal Government Warns of Up to 100 Centimeters of Fresh Snow",
+     "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNWFh5b3lfSEJ4NHE0aHF4ajRRZ1lvUzNRWFJ1dzlfWlk3RFRNLTJsTDM4SWFYNjRqQ1dMeFFiUi1OMlh5bXBWaExMUTdaYjR3eWo0TTh3bWlEZDhPLTZyc1k2dXl2SHpjQnRGTHNLMFpPWHo1YTBqZGVncEI3Z3ZwQmhfdXZ1eTNSbF9KQ0VMdlE0RTBoUU1hNENZcGxiVTZ6UlIzcEpsYWhrT3hrNU45RmlGUUVKMk1PNGtUcmR4UmpVZw?oc=5",
+     "desc": "Snow in Switzerland: Federal Government Warns of Up to 100 Centimeters of Fresh Snow blue News",
+     "src": "blue News",
      "lead": ""
     }
    ]
@@ -1112,44 +1112,44 @@
    "flag": "🇹🇼",
    "items": [
     {
-     "dt": "2026-12-11T06:48:48+08:00",
-     "title": "藍委憂鄭麗文拖延藍白合 周榆修喊話：國民黨中央到底想幹嘛？",
-     "link": "https://news.ltn.com.tw/news/politics/breakingnews/5669535",
-     "desc": "針對2028藍白合作議題，國民黨立委王鴻薇在「少康戰情室」節目上表示，現在國民黨藍白合作窗口「請辭待命」，恐拖到明年3月25日（立委補選完），讓黨內很擔心。民眾黨祕書長周榆修則...…",
+     "dt": "2026-12-12T06:47:17+08:00",
+     "title": "12/12各報重點新聞一覽：中天主播涉共諜交保 法界批法官缺國安意識",
+     "link": "https://news.ltn.com.tw/news/life/breakingnews/5670521",
+     "desc": "自由時報 中天前主播涉共諜案 求刑12年 馬德交保 法界批法官缺國安意識 前中天電視主播「馬德」林宸佑涉共諜案，大罷免期間操作輿論，涉充當白手套，協助行賄台灣現、退役軍人換取軍事機密，橋頭地檢署...…",
      "src": "自由時報",
-     "lead": "為達最佳瀏覽效果，建議使用 Chrome、Firefox 或 Microsoft Edge 的瀏覽器。 針對2028藍白合作議題，國民黨立委王鴻薇在「少康戰情室」節目上表示，現在國民黨藍白合作窗口「請辭待命」，恐拖到明年3月25日（立委補選完），讓黨內很擔心。民眾黨祕書長周榆修則喊話國民黨中央「到底想幹嘛？」如果到現在還要去藉著補選去定義輸贏，結果只剩一個「慘」字。 王鴻薇表示，民眾黨主席黃國昌已提出藍白合作的基礎，國民黨副主席也肯定藍白合作的必要性，方向上並無問題，但目前藍白合作窗口（祕書長李乾龍、組發會主委李哲華）處於「請辭待命」狀態，導致合作機制暫時無法啟動。"
+     "lead": "為達最佳瀏覽效果，建議使用 Chrome、Firefox 或 Microsoft Edge 的瀏覽器。 前中天主播「馬德」林宸佑涉共諜案，橋頭地院3日裁定50萬元交保，橋頭地檢署已提起抗告。（資料照） 前中天電視主播「馬德」林宸佑涉共諜案，大罷免期間操作輿論，涉充當白手套，協助行賄台灣現、退役軍人換取軍事機密，橋頭地檢署起訴求刑十二年。橋頭地方法院十二月三日裁定林宸佑五十萬元交保，橋頭地檢署已提起抗告。律師賴中強等法界昨批判法官輕縱共諜，欠缺國安危機意識，更打擊查察共諜案的檢調及國安人員士氣。 市場對於美國擴大晶片管制措施以及人工智慧（AI）基礎設施融資缺口等疑慮加劇，科技股為主的台日韓股市昨日全倒，MSCI亞太指數一度下跌三．二％，是三週來單日最大跌幅。"
     },
     {
-     "dt": "2026-12-11T06:38:03+08:00",
-     "title": "軍公教補發薪資入帳了 加班費也重算",
-     "link": "https://news.ltn.com.tw/news/politics/breakingnews/5669562",
-     "desc": "立法院於11月20日三讀通過今年度中央政府總預算追加預算案，賴總統已於11月27日公布，其中軍公教主管加給與專業加給定額調增每月各2000元，回溯到7月1日起算，12月陸續補發...…",
+     "dt": "2026-12-12T06:44:34+08:00",
+     "title": "稱徐巧芯、羅智強完了！沈富雄：鄭麗文繼續當主席藍委都會落選",
+     "link": "https://news.ltn.com.tw/news/politics/breakingnews/5670504",
+     "desc": "TVBS最新政黨民調顯示，國民黨滿意度最低，但對黨主席鄭麗文是否下台看法分歧，40%認為應該，41%認為不應該。不過，前立委沈富雄在「少康戰情室」節目上直言，「最擔心鄭麗文繼續...…",
      "src": "自由時報",
-     "lead": "為達最佳瀏覽效果，建議使用 Chrome、Firefox 或 Microsoft Edge 的瀏覽器。 軍公教主管加給與專業加給定額調增各2000元，回溯到7月1日起算，已於12月陸續補發，台灣公務革新力量聯盟強調，補發薪資之外，7月以來的加班費也要重算。（彭博檔案照） 立法院於11月20日三讀通過今年度中央政府總預算追加預算案，賴總統已於11月27日公布，其中軍公教主管加給與專業加給定額調增每月各2000元，回溯到7月1日起算，12月陸續補發入帳，有部分軍公教已領到，台灣公務革新力量聯盟強調，補發薪資之外，7月以來的加班費也要重算。對此，行政院人事總處表示，已經發函給各機關，應自待遇調整生效日起，按調整後俸給標準予以核計補發。"
+     "lead": "為達最佳瀏覽效果，建議使用 Chrome、Firefox 或 Microsoft Edge 的瀏覽器。 TVBS最新政黨民調顯示，國民黨滿意度最低，但對黨主席鄭麗文是否下台看法分歧，40%認為應該，41%認為不應該。不過，前立委沈富雄在「少康戰情室」節目上直言，「最擔心鄭麗文繼續當主席」的是尋求連任的國民黨現任立委，就怕鄭這樣子，立委都會落選，只要差個10%，「徐巧芯完了，羅智強完了！中南部就不用講了」。 沈富雄說，這份民調去問黨員或全國人民「黨主席要不要換」？這問錯人，因為這些人對黨主席的來龍去脈、重要性、為什麼是她？他們沒有感覺，所以就亂講。"
     },
     {
-     "dt": "2026-12-11T06:36:09+08:00",
-     "title": "5縣市大雨特報！北部溼涼 南北溫差大",
-     "link": "https://news.ltn.com.tw/news/life/breakingnews/5669560",
-     "desc": "受東北季風加上華南雲雨區東移影響，今晨基隆、新北及宜花東等5縣市持續發布大雨特報，氣象署提醒注意瞬間大雨，並指今（11日）上午水氣仍多，中部以北地區降雨明顯，不過下半天起華南雲雨...…",
+     "dt": "2026-12-12T06:34:53+08:00",
+     "title": "47萬噸垃圾山堆在大里 「移山」成何欣純上任指標挑戰",
+     "link": "https://news.ltn.com.tw/news/life/breakingnews/5670454",
+     "desc": "首次上稿 12-11 22:14更新時間 12-12 06:34 台中市長當選人何欣純25日即將接任，大里掩埋場堆出47萬噸垃圾山就在她的「本命區」中，但文山焚化爐估恐到20...…",
      "src": "自由時報",
-     "lead": "為達最佳瀏覽效果，建議使用 Chrome、Firefox 或 Microsoft Edge 的瀏覽器。 今晨基隆、新北及宜花東等5縣市持續發布大雨特報，氣象署提醒當地注意瞬間大雨，並指今天（11日）上午水氣仍多，中部以北地區降雨仍明顯，外出請記得攜帶雨具。（資料照） 受東北季風加上華南雲雨區東移影響，今晨基隆、新北及宜花東等5縣市持續發布大雨特報，氣象署提醒注意瞬間大雨，並指今（11日）上午水氣仍多，中部以北地區降雨明顯，不過下半天起華南雲雨區離開，剩東北季風持續影響，迎風面北部、東半部及恆春半島有局部短暫陣雨，尤其基隆北海岸及宜蘭、花蓮降雨較明顯，有局部大雨發生機率，而中南部逐漸轉為多雲到晴。"
+     "lead": "為達最佳瀏覽效果，建議使用 Chrome、Firefox 或 Microsoft Edge 的瀏覽器。 台中市長當選人何欣純25日即將接任，大里掩埋場堆出47萬噸垃圾山就在她的「本命區」中，但文山焚化爐估恐到2029年底才可望完工，垃圾去化成為接任市長後指標挑戰；何欣純說，她處理焚化爐進場廚餘與垃圾「分流」，將規劃興建廚餘處理場，讓焚化爐優先處理垃圾，否則「一堆再堆永遠去化不了」。 大里掩埋場已堆逾47萬噸垃圾，台中市長盧秀燕採取打包策略，讓暫置垃圾不外露，台中市府推動文山焚化爐汰舊換新工程已在10月動工，預估要到2029年底完工，2030年才能營運，屆時何欣純第一任任期也近尾聲，大里垃圾山處理燙手山芋如何解決，外界都在看。"
     },
     {
-     "dt": "2026-12-10T23:03:29+08:00",
-     "title": "荷蘭眾院促與台簽署貿易協定 外交部：共同打造民主供應鏈",
-     "link": "https://www.cna.com.tw/news/aipl/202612100361.aspx",
-     "desc": "（中央社記者楊堯茹台北10日電）荷蘭國會眾議院日前通過動議案，籲請荷蘭政府在歐盟層級積極尋求與台灣進一步簽署貿易及投資協定的機會。外交部今天表示歡迎，將持續深化台荷及台歐半導體合作，共同打造更具韌性的全球民主供應鏈。",
+     "dt": "2026-12-11T20:59:49+08:00",
+     "title": "台港交流 策進會：2027年力促經貿、觀光交流互訪",
+     "link": "https://www.cna.com.tw/news/acn/202612110273.aspx",
+     "desc": "（中央社記者廖文綺台北11日電）台港策進會經合會今天舉行年度委員會議，確認明年台港經貿交流工作，將繼續與地方政府協力推動觀光，邀香港工商團體訪台，並籌組經貿交流團訪港，盼藉由頻繁互訪交流，共創台港產業經濟互利。",
      "src": "中央社 政治",
-     "lead": "（中央社記者 楊堯茹 台北10日電）荷蘭國會眾議院日前通過動議案，籲請荷蘭政府在歐盟層級積極尋求與台灣進一步簽署貿易及投資協定的機會。外交部今天表示歡迎，將持續深化台荷及台歐半導體合作，共同打造更具韌性的全球民主供應鏈。 外交部今天發布新聞稿表示，荷蘭國會眾議院日前以136比13高票通過由正確答案21黨（JA21）眾議員胡西凡（Michiel Hoogeveen）提出的「促進歐盟與台灣簽署貿易及投資協定」動議案，籲請荷蘭政府在歐盟層級積極尋求與台灣進一步簽署貿易及投資協定的機會，外交部對此表達誠摯歡迎與感謝。 該動議案指出，荷蘭與台灣皆為半導體產業的重要參與者，進一步深化經濟合作將有助於建立更具韌性及多元化的供應鏈；籲請荷蘭政府在歐盟層級積極尋求與台灣進一步簽署貿易及投資協定的機會，並特別聚焦半導體領域。"
+     "lead": "（中央社記者 廖文綺 台北11日電）台港策進會經合會今天舉行年度委員會議，確認明年台港經貿交流工作，將繼續與地方政府協力推動觀光，邀香港工商團體訪台，並籌組經貿交流團訪港，盼藉由頻繁互訪交流，共創台港產業經濟互利。 根據策進會新聞稿，財團法人台港經濟文化合作策進會（策進會）經濟合作委員會（經合會）年度委員會議回顧今年及規劃明年台港經貿交流工作。 策進會副董事長兼經合會召集人許舒博致詞時表示，經合會積極配合政府政策，持續推廣地方觀光商機，且秉持台港交流「有來有往」推進原則，今年共舉辦4個交流團，邀請香港旅遊公會業者及網紅來台踩線，與交通部觀光署、連江縣、高雄市、台東縣及花蓮縣政府、地方產業公會、農特產品及旅宿業者交流座談，協力行銷地方觀光商機。"
     },
     {
-     "dt": "2026-12-10T20:42:25+08:00",
-     "title": "外交部：帛琉艾萊州長訪台 深化地方政府間合作關係",
-     "link": "https://www.cna.com.tw/news/aipl/202612100335.aspx",
-     "desc": "（中央社記者楊堯茹台北10日電）友邦帛琉艾萊州長Norman H. Ngiratecheboet訪台，外交部長林佳龍設宴款待時，雙方就結合台灣專業優勢與帛琉在地資源拓展合作進行深入討論，外交部今天表示，訪團此行進一步深化台帛地方政府間的友好情誼及實質合作關係。",
+     "dt": "2026-12-11T20:26:29+08:00",
+     "title": "學者控中國發起知識戰爭 籲藏人做好防衛捍衛西藏",
+     "link": "https://www.cna.com.tw/news/aipl/202612110264.aspx",
+     "desc": "（中央社記者吳書緯台北11日電）藏人教育社會學者嘉洛今天表示，進行田野調查後發現，中國正在對西藏發起「知識戰爭」，呼籲藏人透過學術、理論等方式，做好「知識防衛」，也希望流亡的藏族青年，參與捍衛西藏的行動。",
      "src": "中央社 政治",
-     "lead": "（中央社記者 楊堯茹 台北10日電）友邦帛琉艾萊州長Norman H. Ngiratecheboet訪台，外交部長林佳龍設宴款待時，雙方就結合台灣專業優勢與帛琉在地資源拓展合作進行深入討論，外交部今天表示，訪團此行進一步深化台帛地方政府間的友好情誼及實質合作關係。 外交部今天發布新聞稿指出，太平洋友邦帛琉共和國艾萊州（Airai State）州長Norman H. Ngiratecheboet應邀於7日至10日率領該州領袖及代表團訪台，期間與台灣政府及相關單位就觀光、產業發展及生態永續等議題深入交流，訪團此行圓滿順利，進一步深化台帛地方政府間的友好情誼及實質合作關係。"
+     "lead": "（中央社記者 吳書緯 台北11日電）藏人教育社會學者嘉洛今天表示，進行田野調查後發現，中國正在對西藏發起「知識戰爭」，呼籲藏人透過學術、理論等方式，做好「知識防衛」，也希望流亡的藏族青年，參與捍衛西藏的行動。 台灣民主基金會今天舉行亞洲民主人權獎交流座談會，邀請今年亞洲民主人權獎得獎者嘉洛（Gyal Lo）專題分享及與談交流。 在加拿大獲得博士學位的嘉洛以英文發言表示，中國2016年在西藏推動寄宿制學前教育政策，他親眼見證2名年僅4、5歲，原本與他互動熱絡的姪孫女，在進入寄宿學校3個月後，與他只剩下眼神交流，不再有情感上的互動，且失去跟父母交談的語言能力，以及不習慣與家人分享相同的藏人身分。"
     }
    ]
   }
